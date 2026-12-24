@@ -1,0 +1,2001 @@
+User_ID,Variant,Region,Premium_Status,Account_Age_Days,Podcast_Observed_Days,Podcast_Missing_Days,Podcast_Known_Minutes,Podcast_Active_Days,Podcast_Data_Complete
+U428241,Treatment,LATAM,Free,236.0,12,0,178.5,10,True
+U454990,Control,Europe,Free,770.0,8,0,89.1,6,True
+U195228,Treatment,APAC,Premium,983.0,13,0,59.0,11,True
+U651302,Treatment,North America,Free,314.0,11,0,139.6,11,True
+U926541,Control,Europe,Free,430.0,9,0,57.699999999999996,8,True
+U643893,Treatment,North America,Free,1102.0,8,0,43.5,7,True
+U279338,Control,Europe,Premium,981.0,13,0,104.3,8,True
+U727780,Control,North America,Premium,718.0,8,0,16.8,3,True
+U769556,Control,North America,Premium,792.0,7,1,81.8,5,False
+U712735,Treatment,LATAM,Premium,288.0,9,0,73.2,5,True
+U104260,Control,North America,Premium,1119.0,12,0,102.5,7,True
+U817494,Control,North America,Premium,1491.0,8,0,64.2,5,True
+U857648,Control,MEA,Free,2417.0,9,0,29.5,3,True
+U154382,Control,North America,Premium,866.0,12,0,82.0,9,True
+U355334,Control,Europe,Free,1525.0,13,0,293.09999999999997,9,True
+U119704,Treatment,Europe,Free,223.0,5,1,0.0,0,False
+U722825,Control,North America,Free,861.0,10,0,77.10000000000001,10,True
+U331211,Control,Europe,Premium,715.0,9,0,125.6,5,True
+U940174,Treatment,North America,Premium,615.0,12,0,86.0,9,True
+U708073,Control,LATAM,Premium,1301.0,7,0,59.599999999999994,5,True
+U845017,Treatment,North America,Premium,1053.0,10,0,425.7,7,True
+U946324,Control,North America,Premium,181.0,13,0,148.0,9,True
+U472672,Control,Europe,Free,1089.0,7,0,74.8,4,True
+U897213,Control,APAC,Premium,526.0,10,0,154.6,9,True
+U149901,Control,APAC,Premium,803.0,7,1,42.0,5,False
+U570109,Control,MEA,Premium,595.0,14,0,213.20000000000002,10,True
+U472876,Treatment,LATAM,Free,277.0,9,0,51.6,5,True
+U730903,Control,LATAM,Free,299.0,7,0,61.099999999999994,5,True
+U315011,Treatment,Europe,Premium,244.0,8,0,70.8,6,True
+U454213,Treatment,APAC,Free,627.0,10,0,84.6,9,True
+U772904,Control,Europe,Free,1267.0,8,0,22.3,4,True
+U551800,Treatment,Europe,Free,1416.0,6,0,31.9,4,True
+U157246,Control,LATAM,Free,697.0,6,0,93.1,4,True
+U595214,Control,Europe,Free,,14,0,110.5,9,True
+U114141,Control,North America,Premium,516.0,13,0,493.90000000000003,12,True
+U148632,Treatment,Europe,Premium,366.0,7,0,305.3,6,True
+U511379,Treatment,Europe,Premium,449.0,7,0,175.7,6,True
+U801085,Control,APAC,Free,741.0,12,0,346.5,9,True
+U519462,Treatment,Europe,Free,435.0,6,0,57.0,3,True
+U854002,Treatment,APAC,Free,206.0,5,0,33.5,2,True
+U949242,Control,Europe,Free,707.0,11,0,110.6,8,True
+U532768,Treatment,APAC,Free,527.0,10,0,251.7,6,True
+U885367,Treatment,North America,Premium,1957.0,8,0,92.4,5,True
+U767916,Treatment,MEA,Premium,221.0,13,1,238.4,10,False
+U493834,Treatment,Europe,Free,,9,0,198.6,7,True
+U266503,Control,North America,Free,470.0,6,0,38.8,4,True
+U175732,Control,North America,Free,1433.0,9,0,137.29999999999998,7,True
+U289047,Treatment,North America,Free,389.0,12,0,148.6,7,True
+U863592,Control,Europe,Free,1052.0,12,0,182.8,12,True
+U364473,Control,LATAM,Free,270.0,9,0,35.5,3,True
+U470281,Treatment,MEA,Free,1066.0,14,0,91.2,10,True
+U781668,Control,LATAM,Free,628.0,13,0,144.20000000000002,8,True
+U337790,Control,Europe,Premium,278.0,11,0,44.1,6,True
+U693714,Treatment,Europe,Free,414.0,11,1,388.8,7,False
+U581553,Control,APAC,Free,1057.0,14,0,236.2,11,True
+U297180,Control,APAC,Free,699.0,12,0,49.0,7,True
+U398627,Treatment,North America,Free,360.0,13,0,99.3,9,True
+U382287,Control,MEA,Premium,542.0,10,0,168.1,5,True
+U259850,Control,Europe,Premium,717.0,12,0,109.7,11,True
+U370928,Control,APAC,Premium,102.0,9,0,27.9,5,True
+U447066,Treatment,MEA,Premium,465.0,11,0,102.0,6,True
+U104232,Control,LATAM,Free,,3,0,89.5,2,True
+U132380,Treatment,North America,Free,1439.0,8,0,112.30000000000001,6,True
+U373919,Control,Europe,Free,464.0,12,0,128.1,6,True
+U667688,Control,North America,Free,1064.0,10,0,88.3,7,True
+U909832,Treatment,APAC,Premium,664.0,12,0,82.4,8,True
+U143983,Treatment,North America,Free,1171.0,11,0,190.0,7,True
+U325143,Treatment,LATAM,Free,638.0,10,0,195.0,8,True
+U867062,Control,APAC,Free,1068.0,13,0,266.1,10,True
+U860144,Treatment,North America,Free,516.0,5,0,70.0,4,True
+U454113,Treatment,Europe,Premium,196.0,3,0,24.1,2,True
+U952036,Control,LATAM,Free,698.0,10,0,138.9,8,True
+U366233,Control,Europe,Free,523.0,7,0,187.4,6,True
+U515602,Treatment,North America,Free,639.0,12,0,56.1,7,True
+U399520,Control,North America,Premium,1122.0,14,0,68.1,11,True
+U607088,Treatment,Europe,Free,2397.0,13,0,155.20000000000002,7,True
+U922262,Treatment,LATAM,Premium,1738.0,12,0,392.7,6,True
+U935965,Control,Europe,Free,619.0,9,0,55.3,6,True
+U723046,Control,North America,Free,363.0,13,0,139.4,11,True
+U579154,Control,Europe,Premium,,11,0,166.2,9,True
+U412640,Control,Europe,Free,579.0,7,0,83.5,5,True
+U290544,Control,North America,Free,1885.0,10,0,131.0,9,True
+U411232,Treatment,LATAM,Premium,2040.0,10,0,36.3,6,True
+U593776,Control,Europe,Free,1185.0,11,0,30.900000000000002,6,True
+U854392,Treatment,Europe,Free,287.0,8,0,54.7,5,True
+U706383,Control,MEA,Premium,713.0,6,0,94.2,4,True
+U720365,Control,Europe,Free,912.0,9,1,72.3,8,False
+U993661,Control,LATAM,Free,672.0,8,0,161.8,7,True
+U569172,Treatment,North America,Free,664.0,9,0,35.9,5,True
+U854843,Control,North America,Premium,784.0,13,0,77.0,6,True
+U185898,Control,North America,Free,3176.0,11,0,76.5,7,True
+U497109,Treatment,APAC,Free,447.0,10,1,115.4,8,False
+U490428,Treatment,APAC,Premium,2384.0,14,0,406.4,12,True
+U575635,Control,North America,Premium,954.0,8,0,58.3,6,True
+U513840,Treatment,North America,Premium,897.0,7,0,15.5,2,True
+U640828,Control,Europe,Free,594.0,6,0,44.4,5,True
+U755827,Control,Europe,Free,500.0,12,0,149.4,9,True
+U104390,Control,LATAM,Free,115.0,7,0,13.4,3,True
+U905669,Control,LATAM,Premium,372.0,14,0,67.1,9,True
+U898039,Control,APAC,Free,145.0,10,0,53.7,6,True
+U801450,Treatment,North America,Premium,143.0,13,0,89.2,10,True
+U629058,Control,LATAM,Free,244.0,12,0,53.099999999999994,9,True
+U567197,Treatment,Europe,Premium,1494.0,8,1,254.2,7,False
+U120376,Treatment,Europe,Premium,1489.0,13,0,73.0,11,True
+U895339,Treatment,APAC,Free,379.0,10,0,246.6,8,True
+U681847,Treatment,North America,Premium,188.0,7,0,185.79999999999998,6,True
+U577388,Treatment,LATAM,Premium,483.0,11,0,154.7,7,True
+U633620,Treatment,LATAM,Free,1079.0,12,0,236.60000000000002,7,True
+U117103,Control,APAC,Free,1299.0,8,0,53.7,6,True
+U154874,Control,Europe,Premium,780.0,11,0,28.0,5,True
+U371404,Treatment,Europe,Free,879.0,10,0,46.5,8,True
+U851491,Treatment,APAC,Free,821.0,9,0,221.7,7,True
+U354896,Control,APAC,Free,156.0,12,0,33.2,8,True
+U407163,Treatment,Europe,Premium,206.0,10,0,76.5,7,True
+U567523,Control,APAC,Free,1949.0,10,0,64.1,8,True
+U853270,Treatment,North America,Premium,777.0,8,0,173.29999999999998,5,True
+U711176,Control,Europe,Free,86.0,6,0,35.800000000000004,3,True
+U952296,Control,APAC,Free,916.0,9,0,280.6,7,True
+U460976,Control,Europe,Premium,313.0,13,0,147.2,7,True
+U625137,Control,Europe,Free,1368.0,9,0,116.9,7,True
+U564346,Control,MEA,Free,1273.0,9,0,108.8,5,True
+U432613,Control,APAC,Free,1039.0,12,1,56.2,8,False
+U202905,Control,APAC,Premium,771.0,9,0,529.3,7,True
+U209334,Control,Europe,Free,1588.0,7,0,49.0,4,True
+U389758,Control,MEA,Free,1694.0,11,0,113.5,8,True
+U961808,Control,North America,Free,320.0,12,0,258.8,9,True
+U629709,Control,Europe,Free,1031.0,9,0,115.1,5,True
+U649102,Control,Europe,Free,429.0,11,0,118.3,5,True
+U556236,Control,APAC,Free,282.0,6,0,63.9,4,True
+U406898,Control,APAC,Free,1693.0,9,0,26.900000000000002,8,True
+U373666,Control,LATAM,Free,1144.0,10,0,229.0,5,True
+U812928,Treatment,LATAM,Premium,817.0,9,0,78.3,6,True
+U191545,Treatment,Europe,Premium,347.0,12,0,181.20000000000002,8,True
+U927652,Treatment,Europe,Free,1725.0,10,0,39.4,8,True
+U253066,Treatment,Europe,Free,310.0,11,0,297.3,9,True
+U900391,Treatment,North America,Free,252.0,4,0,24.599999999999998,4,True
+U669249,Control,Europe,Premium,676.0,14,0,265.1,10,True
+U761563,Treatment,APAC,Free,1078.0,6,0,38.3,5,True
+U195545,Treatment,LATAM,Free,520.0,11,0,131.3,11,True
+U487545,Treatment,APAC,Free,,13,0,61.0,9,True
+U229675,Treatment,Europe,Free,762.0,13,0,209.8,9,True
+U246385,Control,Europe,Free,427.0,8,0,60.8,6,True
+U954923,Treatment,North America,Free,466.0,11,0,155.9,8,True
+U409094,Treatment,Europe,Premium,2091.0,10,0,236.39999999999998,6,True
+U861710,Control,Europe,Premium,630.0,9,0,70.3,6,True
+U138797,Treatment,North America,Premium,1655.0,11,0,102.1,8,True
+U320791,Control,North America,Premium,138.0,7,0,125.9,5,True
+U805112,Treatment,LATAM,Free,1386.0,12,0,661.6,10,True
+U775494,Treatment,Europe,Premium,362.0,12,0,710.8000000000001,9,True
+U779416,Control,Europe,Premium,1163.0,12,0,45.7,9,True
+U184772,Treatment,North America,Premium,359.0,10,0,177.4,7,True
+U598478,Control,Europe,Premium,493.0,14,0,234.1,11,True
+U192542,Treatment,Europe,Free,275.0,9,0,211.89999999999998,8,True
+U819612,Treatment,Europe,Free,1178.0,11,0,97.7,8,True
+U385422,Treatment,Europe,Free,1304.0,6,0,36.800000000000004,3,True
+U206367,Treatment,North America,Free,371.0,8,0,123.4,5,True
+U569196,Control,APAC,Free,176.0,14,0,95.6,11,True
+U468120,Control,North America,Free,1640.0,9,1,259.0,9,False
+U423217,Control,Europe,Free,409.0,13,0,100.1,6,True
+U890125,Control,North America,Premium,606.0,9,0,50.699999999999996,5,True
+U853556,Control,Europe,Premium,318.0,7,0,132.20000000000002,4,True
+U351728,Control,North America,Premium,,12,0,48.3,10,True
+U239649,Control,APAC,Free,1121.0,11,0,83.5,7,True
+U708956,Control,Europe,Premium,1817.0,10,0,67.2,6,True
+U736389,Treatment,LATAM,Premium,1413.0,9,0,520.1,9,True
+U387855,Control,North America,Premium,1349.0,8,0,69.2,5,True
+U102075,Treatment,North America,Premium,648.0,8,0,25.5,6,True
+U339182,Control,Europe,Free,590.0,9,0,56.1,5,True
+U105843,Control,Europe,Free,1092.0,11,0,129.0,9,True
+U923274,Treatment,Europe,Premium,621.0,14,0,277.9,10,True
+U685875,Control,MEA,Premium,1445.0,8,1,524.6,6,False
+U448307,Control,LATAM,Free,301.0,13,0,451.5,11,True
+U798489,Treatment,MEA,Free,135.0,12,0,220.0,8,True
+U898223,Control,North America,Free,1007.0,8,0,32.6,5,True
+U487410,Control,APAC,Free,451.0,10,0,388.1,7,True
+U706074,Treatment,Europe,Premium,262.0,6,0,106.8,5,True
+U527245,Control,LATAM,Premium,2558.0,11,1,89.4,7,False
+U930471,Treatment,MEA,Free,693.0,7,0,45.199999999999996,6,True
+U445731,Control,LATAM,Free,211.0,9,0,39.0,6,True
+U337054,Treatment,APAC,Free,409.0,7,1,85.4,4,False
+U437953,Treatment,LATAM,Free,553.0,9,0,146.8,8,True
+U885491,Treatment,North America,Free,992.0,10,0,144.2,7,True
+U715270,Treatment,LATAM,Premium,411.0,7,0,123.3,6,True
+U831892,Control,Europe,Premium,613.0,5,0,12.7,2,True
+U544174,Treatment,APAC,Free,837.0,12,0,41.2,8,True
+U818293,Control,APAC,Premium,949.0,9,0,94.9,6,True
+U815130,Treatment,North America,Premium,646.0,9,0,82.7,5,True
+U171050,Treatment,North America,Free,2070.0,11,0,106.19999999999999,7,True
+U469789,Control,North America,Premium,1111.0,9,0,104.4,6,True
+U862152,Treatment,Europe,Premium,1069.0,10,1,158.4,7,False
+U198165,Control,North America,Premium,1043.0,14,0,271.0,8,True
+U799821,Treatment,LATAM,Free,1452.0,11,0,67.1,8,True
+U819153,Treatment,Europe,Free,798.0,8,0,106.2,4,True
+U462707,Control,APAC,Free,297.0,7,1,253.89999999999998,6,False
+U106351,Treatment,North America,Free,918.0,12,0,148.3,12,True
+U233289,Treatment,Europe,Free,1000.0,8,0,99.0,5,True
+U448825,Control,North America,Premium,1603.0,5,0,52.9,4,True
+U712981,Treatment,APAC,Free,271.0,13,0,109.7,11,True
+U610226,Control,North America,Free,332.0,10,0,83.6,6,True
+U932429,Treatment,North America,Premium,710.0,7,0,79.3,4,True
+U975144,Control,North America,Free,1063.0,7,0,226.9,3,True
+U818942,Treatment,APAC,Free,228.0,11,0,63.4,7,True
+U383504,Treatment,North America,Premium,278.0,9,0,93.0,7,True
+U247781,Control,LATAM,Free,1238.0,7,0,120.3,5,True
+U762625,Control,LATAM,Free,237.0,12,0,686.7,9,True
+U653177,Treatment,APAC,Premium,336.0,6,0,129.3,4,True
+U349966,Treatment,North America,Free,1291.0,6,0,54.3,6,True
+U192547,Control,North America,Free,1053.0,8,1,162.7,6,False
+U671240,Control,Europe,Free,414.0,10,0,88.4,8,True
+U751648,Control,North America,Premium,971.0,5,0,41.099999999999994,2,True
+U867109,Treatment,LATAM,Free,846.0,12,0,71.7,9,True
+U572294,Control,Europe,Premium,628.0,6,1,55.5,4,False
+U799228,Treatment,Europe,Free,510.0,10,0,105.7,8,True
+U166802,Control,North America,Premium,945.0,9,0,192.3,7,True
+U501856,Treatment,Europe,Free,257.0,13,0,168.7,9,True
+U873509,Control,North America,Free,937.0,10,0,177.4,8,True
+U140099,Control,LATAM,Free,791.0,7,0,141.8,5,True
+U263751,Treatment,North America,Premium,832.0,9,0,175.5,6,True
+U238338,Treatment,MEA,Free,324.0,7,0,77.1,6,True
+U572029,Control,LATAM,Free,1629.0,8,0,43.4,6,True
+U587503,Control,North America,Free,415.0,12,1,181.2,8,False
+U237555,Control,North America,Free,469.0,10,0,150.7,5,True
+U955074,Control,Europe,Premium,609.0,12,0,169.3,9,True
+U386556,Control,North America,Free,1051.0,10,0,181.9,7,True
+U700784,Treatment,North America,Free,815.0,7,0,38.8,3,True
+U258605,Control,APAC,Free,,4,0,32.6,1,True
+U553006,Treatment,LATAM,Free,686.0,12,0,114.9,6,True
+U991228,Control,North America,Free,728.0,7,0,158.9,5,True
+U201510,Control,Europe,Free,1655.0,11,0,152.7,10,True
+U564655,Treatment,North America,Free,546.0,8,0,119.19999999999999,8,True
+U303555,Control,MEA,Premium,989.0,10,0,101.0,8,True
+U509603,Treatment,North America,Free,3314.0,6,0,117.3,5,True
+U543748,Control,LATAM,Premium,1473.0,8,0,211.20000000000002,7,True
+U746482,Treatment,APAC,Free,309.0,8,0,72.8,4,True
+U358657,Treatment,North America,Free,1147.0,13,0,51.199999999999996,8,True
+U712265,Treatment,North America,Free,940.0,10,0,126.5,8,True
+U493130,Control,Europe,Free,,6,0,56.5,5,True
+U914677,Control,APAC,Premium,1156.0,10,0,65.2,7,True
+U225846,Control,Europe,Premium,305.0,14,0,357.59999999999997,9,True
+U263869,Treatment,LATAM,Premium,422.0,10,0,54.599999999999994,9,True
+U508359,Control,APAC,Premium,614.0,9,0,214.9,6,True
+U316243,Control,APAC,Free,514.0,4,0,13.7,3,True
+U181250,Control,Europe,Free,,14,0,19.4,8,True
+U693842,Control,Europe,Premium,672.0,10,0,116.3,6,True
+U930125,Control,LATAM,Free,475.0,8,0,49.2,4,True
+U184478,Control,North America,Free,1457.0,6,0,23.1,2,True
+U139657,Control,APAC,Premium,1046.0,13,0,115.4,7,True
+U647110,Treatment,North America,Premium,203.0,13,0,116.9,9,True
+U503747,Control,North America,Premium,199.0,10,0,95.4,6,True
+U255354,Control,APAC,Free,477.0,10,1,26.7,4,False
+U931507,Treatment,Europe,Premium,227.0,9,0,449.2,8,True
+U651969,Treatment,North America,Free,1308.0,13,0,244.60000000000002,12,True
+U854577,Control,North America,Free,438.0,7,0,60.7,6,True
+U990514,Treatment,Europe,Free,989.0,11,0,116.8,10,True
+U392284,Treatment,APAC,Premium,1136.0,11,0,225.4,8,True
+U276280,Treatment,North America,Premium,116.0,10,0,54.9,7,True
+U489339,Treatment,North America,Premium,455.0,3,0,22.8,2,True
+U260873,Treatment,Europe,Free,594.0,9,0,43.2,6,True
+U616432,Control,MEA,Free,840.0,13,0,176.5,10,True
+U408404,Control,North America,Free,1259.0,7,0,11.3,3,True
+U581848,Treatment,MEA,Premium,2631.0,12,0,133.9,10,True
+U433264,Treatment,APAC,Free,1939.0,10,2,93.1,8,False
+U248706,Control,North America,Free,666.0,9,0,129.5,6,True
+U507212,Control,APAC,Premium,661.0,13,0,70.2,8,True
+U994174,Treatment,LATAM,Free,1811.0,9,0,121.00000000000001,5,True
+U658644,Control,Europe,Premium,693.0,9,0,180.1,8,True
+U776129,Treatment,Europe,Free,446.0,11,0,58.9,7,True
+U837869,Treatment,APAC,Premium,1322.0,10,0,131.1,8,True
+U329689,Treatment,APAC,Free,869.0,5,0,21.2,3,True
+U185525,Treatment,APAC,Free,197.0,7,0,47.3,4,True
+U866571,Treatment,MEA,Free,550.0,12,0,192.0,10,True
+U528896,Treatment,Europe,Free,234.0,11,0,39.9,8,True
+U259431,Treatment,APAC,Premium,52.0,9,0,45.4,7,True
+U122526,Treatment,APAC,Free,2112.0,12,0,351.8,9,True
+U597447,Treatment,North America,Free,759.0,12,0,168.79999999999998,7,True
+U180377,Control,North America,Premium,565.0,11,0,23.0,7,True
+U985257,Treatment,Europe,Free,474.0,7,0,14.5,4,True
+U336436,Control,APAC,Premium,703.0,10,0,237.7,7,True
+U944992,Treatment,North America,Premium,470.0,12,0,121.7,9,True
+U989614,Treatment,LATAM,Free,313.0,14,0,181.9,9,True
+U216549,Control,North America,Premium,492.0,5,0,87.8,4,True
+U399414,Control,Europe,Free,1698.0,8,0,126.2,5,True
+U809923,Control,LATAM,Free,1302.0,8,0,45.0,6,True
+U467719,Treatment,North America,Free,492.0,13,0,214.0,12,True
+U492161,Control,APAC,Premium,2250.0,8,0,57.5,7,True
+U625587,Control,North America,Premium,661.0,14,0,338.2,9,True
+U468559,Treatment,APAC,Free,375.0,8,0,149.6,8,True
+U176188,Treatment,North America,Premium,896.0,12,0,137.3,8,True
+U256399,Control,MEA,Free,1872.0,11,0,82.2,4,True
+U814851,Control,LATAM,Premium,1646.0,9,0,392.3,4,True
+U197954,Treatment,North America,Premium,390.0,13,0,88.89999999999999,5,True
+U778360,Treatment,North America,Premium,262.0,11,0,191.0,7,True
+U508932,Treatment,North America,Premium,527.0,11,0,84.1,7,True
+U663212,Control,Europe,Premium,1001.0,11,0,98.8,7,True
+U863258,Control,APAC,Free,1189.0,10,0,57.0,9,True
+U889538,Control,Europe,Premium,1497.0,3,0,46.599999999999994,3,True
+U878256,Treatment,Europe,Premium,788.0,13,0,137.4,9,True
+U944593,Control,Europe,Premium,807.0,11,0,352.4,9,True
+U752345,Control,Europe,Free,768.0,6,1,25.1,5,False
+U112506,Treatment,LATAM,Premium,1373.0,11,0,214.29999999999998,11,True
+U590701,Treatment,Europe,Free,1203.0,14,0,531.7,11,True
+U380220,Treatment,LATAM,Free,379.0,12,0,113.4,8,True
+U409020,Control,MEA,Free,1107.0,12,0,114.30000000000001,7,True
+U799657,Control,Europe,Free,1315.0,8,0,46.0,6,True
+U178639,Control,North America,Premium,1384.0,8,0,64.2,6,True
+U459988,Control,North America,Free,870.0,8,0,26.8,7,True
+U466630,Treatment,Europe,Premium,837.0,7,0,99.60000000000001,5,True
+U852395,Control,Europe,Premium,682.0,5,0,38.7,4,True
+U429888,Treatment,MEA,Free,734.0,6,0,124.5,4,True
+U781574,Treatment,LATAM,Premium,2033.0,12,0,83.89999999999999,8,True
+U273329,Treatment,Europe,Free,751.0,14,0,103.5,9,True
+U841433,Control,APAC,Premium,404.0,12,0,73.7,7,True
+U821643,Control,North America,Premium,882.0,12,0,185.8,8,True
+U104762,Control,APAC,Free,1174.0,12,0,72.4,5,True
+U368545,Control,North America,Premium,1347.0,6,0,17.3,5,True
+U383273,Control,LATAM,Free,310.0,13,0,95.7,9,True
+U866061,Control,MEA,Free,1773.0,10,0,314.7,8,True
+U319869,Treatment,APAC,Premium,1145.0,14,0,203.9,11,True
+U736290,Control,APAC,Free,1709.0,14,0,79.8,7,True
+U940412,Treatment,Europe,Premium,219.0,11,0,112.1,9,True
+U576646,Control,APAC,Free,1419.0,1,0,18.4,1,True
+U675561,Control,Europe,Free,298.0,12,0,141.4,10,True
+U381886,Control,LATAM,Premium,574.0,6,1,76.6,4,False
+U926598,Control,North America,Free,1170.0,10,0,73.2,7,True
+U425972,Control,North America,Premium,273.0,7,0,79.3,5,True
+U885963,Treatment,Europe,Free,467.0,11,0,116.2,7,True
+U422116,Control,North America,Premium,216.0,13,1,753.1,11,False
+U237873,Control,LATAM,Premium,1149.0,7,0,209.4,4,True
+U303840,Treatment,APAC,Free,374.0,12,0,49.5,9,True
+U345496,Control,MEA,Free,718.0,11,1,95.0,10,False
+U214045,Treatment,North America,Free,941.0,13,0,108.0,8,True
+U596456,Control,MEA,Premium,875.0,13,0,535.7,10,True
+U927563,Treatment,North America,Free,821.0,14,0,375.8,10,True
+U794244,Control,Europe,Free,820.0,10,0,101.3,7,True
+U961730,Control,APAC,Premium,229.0,9,0,136.7,8,True
+U302576,Treatment,North America,Free,598.0,10,0,107.8,8,True
+U975031,Treatment,North America,Free,815.0,9,0,557.4,8,True
+U358895,Control,North America,Free,754.0,12,0,88.7,6,True
+U656907,Treatment,Europe,Free,650.0,9,0,73.9,7,True
+U237786,Control,APAC,Premium,416.0,8,1,215.8,5,False
+U613875,Control,North America,Premium,,14,0,344.2,6,True
+U229134,Control,North America,Premium,975.0,12,0,131.1,10,True
+U386644,Treatment,Europe,Premium,516.0,10,0,437.7,9,True
+U545368,Control,North America,Free,1353.0,3,0,19.5,2,True
+U761023,Treatment,LATAM,Free,1796.0,11,0,63.800000000000004,6,True
+U860886,Control,MEA,Premium,,12,0,327.1,9,True
+U216136,Treatment,APAC,Premium,386.0,8,0,73.7,6,True
+U971604,Treatment,APAC,Premium,270.0,13,0,285.9,10,True
+U677563,Control,Europe,Free,568.0,8,0,89.2,3,True
+U359393,Control,APAC,Premium,690.0,12,0,72.2,8,True
+U257186,Control,North America,Premium,258.0,4,0,25.5,1,True
+U646678,Treatment,North America,Premium,555.0,9,0,96.5,7,True
+U110855,Control,LATAM,Premium,1307.0,5,0,60.1,4,True
+U619692,Treatment,North America,Free,97.0,6,0,198.3,4,True
+U970047,Control,APAC,Free,760.0,7,0,98.60000000000001,7,True
+U748470,Treatment,LATAM,Free,465.0,6,1,190.0,5,False
+U514385,Control,MEA,Free,706.0,10,0,104.6,8,True
+U320841,Treatment,Europe,Premium,1858.0,12,0,141.2,7,True
+U844598,Treatment,Europe,Free,682.0,12,0,179.39999999999998,10,True
+U690811,Control,LATAM,Free,613.0,11,0,25.4,4,True
+U387543,Treatment,North America,Free,1101.0,11,0,177.2,9,True
+U366487,Control,Europe,Premium,870.0,11,0,121.5,8,True
+U936525,Control,LATAM,Free,763.0,8,0,59.599999999999994,4,True
+U519155,Treatment,MEA,Free,892.0,13,0,280.6,9,True
+U128636,Treatment,LATAM,Premium,1542.0,11,0,130.6,7,True
+U435347,Treatment,North America,Free,1253.0,11,0,94.7,7,True
+U504374,Control,Europe,Free,582.0,8,0,133.3,6,True
+U931295,Control,Europe,Free,1795.0,14,0,60.4,10,True
+U569184,Control,North America,Premium,487.0,8,0,328.2,6,True
+U937560,Treatment,Europe,Premium,760.0,10,0,49.9,7,True
+U597141,Control,North America,Premium,822.0,13,0,201.2,10,True
+U572684,Control,North America,Free,562.0,8,1,85.1,6,False
+U521307,Control,Europe,Premium,1674.0,12,0,71.0,7,True
+U262491,Control,North America,Premium,542.0,5,0,304.2,5,True
+U158284,Control,Europe,Free,644.0,7,0,289.6,4,True
+U229373,Control,North America,Free,1373.0,11,0,117.4,8,True
+U381010,Treatment,LATAM,Free,501.0,14,0,558.0,7,True
+U352295,Treatment,North America,Premium,249.0,7,0,105.4,6,True
+U664952,Control,APAC,Free,776.0,12,0,411.2,8,True
+U236106,Treatment,North America,Free,316.0,3,0,21.1,2,True
+U580793,Treatment,Europe,Premium,288.0,9,0,281.5,8,True
+U146380,Control,Europe,Premium,100.0,7,0,56.5,5,True
+U216109,Control,North America,Premium,115.0,13,0,32.2,10,True
+U504005,Control,Europe,Premium,125.0,12,0,160.8,9,True
+U951652,Control,APAC,Free,1946.0,12,0,466.9,11,True
+U514541,Treatment,APAC,Premium,124.0,11,0,80.89999999999999,10,True
+U705339,Treatment,Europe,Free,310.0,11,0,163.7,9,True
+U695135,Control,North America,Free,652.0,10,2,112.4,7,False
+U621366,Treatment,LATAM,Premium,1068.0,11,0,284.7,7,True
+U469544,Control,Europe,Free,1142.0,13,0,180.7,10,True
+U842023,Treatment,North America,Free,386.0,13,0,70.2,9,True
+U184964,Treatment,APAC,Premium,751.0,10,1,76.9,8,False
+U468634,Control,Europe,Free,638.0,8,0,242.3,7,True
+U669424,Control,LATAM,Free,721.0,7,1,86.4,5,False
+U518673,Treatment,Europe,Premium,790.0,9,0,143.8,6,True
+U462799,Treatment,Europe,Premium,939.0,12,0,216.9,9,True
+U630579,Control,North America,Premium,458.0,9,0,512.4,6,True
+U224904,Control,APAC,Free,1500.0,12,0,159.5,9,True
+U269213,Control,North America,Premium,545.0,12,0,297.4,7,True
+U507375,Treatment,APAC,Premium,2560.0,11,0,175.20000000000002,9,True
+U984375,Treatment,APAC,Free,480.0,5,0,193.5,4,True
+U759677,Treatment,LATAM,Free,760.0,14,0,88.7,11,True
+U270533,Treatment,North America,Free,643.0,13,1,196.8,8,False
+U556467,Treatment,North America,Free,739.0,12,0,62.800000000000004,9,True
+U600442,Treatment,Europe,Free,1397.0,9,0,161.6,6,True
+U184541,Control,Europe,Premium,616.0,6,0,293.79999999999995,5,True
+U868581,Treatment,APAC,Premium,277.0,13,0,184.79999999999998,9,True
+U938234,Control,Europe,Free,452.0,7,0,105.2,5,True
+U629190,Control,APAC,Premium,617.0,13,0,115.2,10,True
+U383956,Treatment,North America,Free,808.0,10,0,61.4,8,True
+U435310,Treatment,Europe,Free,387.0,13,0,120.4,8,True
+U345984,Treatment,North America,Premium,422.0,13,0,137.10000000000002,9,True
+U598947,Control,LATAM,Free,828.0,13,0,88.8,8,True
+U441847,Treatment,North America,Premium,848.0,7,0,64.4,5,True
+U562289,Control,North America,Free,1272.0,11,0,385.70000000000005,6,True
+U352355,Control,APAC,Free,447.0,10,0,117.7,9,True
+U604448,Control,Europe,Free,1001.0,13,0,262.7,8,True
+U187220,Treatment,North America,Free,643.0,7,0,123.7,6,True
+U387752,Control,North America,Premium,498.0,14,0,437.3,10,True
+U567295,Treatment,Europe,Premium,659.0,10,0,267.0,9,True
+U182648,Control,Europe,Free,725.0,10,0,76.7,6,True
+U693756,Control,North America,Free,252.0,7,0,111.1,6,True
+U233424,Treatment,LATAM,Premium,270.0,11,1,604.5,8,False
+U499380,Control,North America,Premium,1093.0,12,0,112.0,7,True
+U339555,Treatment,Europe,Free,535.0,1,0,0.0,0,True
+U899527,Treatment,Europe,Free,812.0,9,0,226.0,8,True
+U764988,Control,North America,Free,1072.0,10,0,98.2,7,True
+U589029,Treatment,North America,Free,661.0,10,0,215.4,8,True
+U899363,Treatment,North America,Free,1014.0,5,0,30.7,3,True
+U878573,Treatment,North America,Free,728.0,12,0,172.1,7,True
+U800070,Treatment,Europe,Free,752.0,4,0,12.600000000000001,3,True
+U976906,Treatment,APAC,Free,1470.0,11,0,78.5,7,True
+U912326,Treatment,APAC,Free,611.0,11,0,103.2,9,True
+U997016,Control,Europe,Premium,1101.0,13,0,63.7,7,True
+U211585,Treatment,Europe,Premium,213.0,11,0,320.2,9,True
+U120797,Treatment,Europe,Free,792.0,8,0,102.4,5,True
+U601370,Treatment,APAC,Free,1710.0,6,0,1.8,1,True
+U706162,Treatment,North America,Free,2674.0,7,0,177.4,7,True
+U371071,Control,North America,Premium,223.0,12,0,88.80000000000001,7,True
+U482229,Treatment,Europe,Premium,533.0,11,0,29.4,6,True
+U318941,Treatment,North America,Free,322.0,10,0,109.2,7,True
+U632941,Control,Europe,Premium,629.0,12,0,113.7,9,True
+U555862,Control,APAC,Premium,1220.0,12,0,313.9,10,True
+U136050,Treatment,APAC,Premium,1504.0,10,0,85.4,8,True
+U963014,Control,North America,Free,1535.0,10,0,61.0,8,True
+U544668,Treatment,Europe,Free,205.0,8,0,40.099999999999994,5,True
+U967973,Control,Europe,Premium,714.0,11,0,117.5,7,True
+U308760,Control,Europe,Free,440.0,11,0,68.0,8,True
+U820458,Treatment,Europe,Premium,603.0,13,0,322.5,10,True
+U114899,Treatment,North America,Premium,489.0,10,0,78.8,6,True
+U964144,Treatment,APAC,Free,215.0,14,0,185.9,11,True
+U121517,Treatment,MEA,Free,1513.0,6,0,94.6,3,True
+U875658,Treatment,LATAM,Free,390.0,9,0,137.0,7,True
+U145016,Treatment,LATAM,Free,447.0,9,0,221.5,8,True
+U748732,Treatment,Europe,Premium,1716.0,7,0,166.0,7,True
+U754276,Treatment,Europe,Premium,181.0,10,0,318.0,8,True
+U490436,Treatment,North America,Free,,8,0,132.5,3,True
+U982980,Control,Europe,Premium,1331.0,4,0,19.3,3,True
+U352193,Control,North America,Free,1631.0,10,0,388.2,7,True
+U702176,Treatment,APAC,Premium,888.0,6,0,111.8,4,True
+U655251,Treatment,Europe,Free,1115.0,10,0,201.6,7,True
+U222574,Treatment,Europe,Premium,1330.0,9,0,74.1,7,True
+U793248,Control,Europe,Premium,636.0,8,0,136.3,7,True
+U497495,Treatment,MEA,Free,347.0,9,0,72.3,8,True
+U896468,Control,North America,Premium,1798.0,7,0,115.39999999999999,3,True
+U248217,Treatment,North America,Premium,1037.0,11,0,66.6,9,True
+U772043,Treatment,North America,Free,714.0,14,0,102.1,12,True
+U854679,Treatment,LATAM,Premium,225.0,8,0,53.3,4,True
+U571568,Treatment,MEA,Premium,78.0,10,0,218.6,8,True
+U813515,Control,North America,Premium,918.0,7,0,55.2,5,True
+U851399,Control,APAC,Free,72.0,12,0,309.3,8,True
+U424866,Treatment,North America,Premium,708.0,11,0,320.6,8,True
+U761269,Treatment,LATAM,Premium,405.0,10,0,172.6,8,True
+U967918,Treatment,North America,Premium,488.0,10,0,415.70000000000005,7,True
+U804200,Control,Europe,Free,1545.0,14,0,126.9,13,True
+U965258,Control,LATAM,Free,408.0,14,0,99.9,10,True
+U943530,Control,Europe,Premium,733.0,13,0,96.10000000000001,9,True
+U984621,Control,North America,Free,410.0,9,0,141.0,9,True
+U493749,Control,APAC,Free,861.0,13,0,144.4,11,True
+U540254,Treatment,MEA,Free,780.0,8,0,71.0,6,True
+U538476,Treatment,Europe,Premium,708.0,10,0,195.2,9,True
+U886153,Control,LATAM,Free,1333.0,8,0,254.60000000000002,6,True
+U423898,Control,APAC,Premium,182.0,10,0,109.80000000000001,5,True
+U327461,Control,North America,Premium,137.0,12,0,323.5,9,True
+U947117,Treatment,APAC,Premium,264.0,12,0,83.5,9,True
+U526699,Control,North America,Premium,783.0,7,0,58.0,5,True
+U490639,Treatment,APAC,Free,962.0,10,0,245.3,10,True
+U737481,Treatment,North America,Premium,28.0,8,1,101.1,7,False
+U702188,Control,North America,Free,954.0,6,0,55.5,5,True
+U502572,Treatment,Europe,Premium,543.0,12,0,40.6,10,True
+U274581,Treatment,Europe,Free,1827.0,10,0,105.4,9,True
+U589265,Control,APAC,Premium,907.0,9,0,55.1,7,True
+U783153,Control,MEA,Premium,1695.0,7,0,47.4,6,True
+U592278,Treatment,North America,Free,1496.0,10,0,166.0,7,True
+U281174,Treatment,North America,Premium,543.0,11,0,133.2,7,True
+U280719,Treatment,Europe,Free,1223.0,13,0,343.4,10,True
+U230315,Treatment,Europe,Free,542.0,9,0,357.8,9,True
+U571027,Control,Europe,Free,1972.0,12,0,60.8,8,True
+U683020,Treatment,APAC,Free,581.0,14,0,381.5,12,True
+U314185,Control,APAC,Premium,993.0,8,0,96.4,6,True
+U299348,Control,North America,Premium,2205.0,7,0,110.6,4,True
+U137416,Treatment,Europe,Free,1023.0,11,0,125.4,10,True
+U662846,Treatment,LATAM,Premium,501.0,5,0,62.5,3,True
+U207487,Treatment,Europe,Premium,237.0,4,0,38.6,2,True
+U271938,Control,North America,Premium,183.0,12,0,151.9,9,True
+U329693,Control,Europe,Free,950.0,12,0,696.6999999999999,7,True
+U260365,Treatment,Europe,Premium,658.0,8,0,55.3,6,True
+U368965,Treatment,North America,Free,268.0,8,0,73.7,7,True
+U504112,Treatment,APAC,Premium,1138.0,14,0,263.8,10,True
+U431442,Treatment,Europe,Premium,1128.0,12,0,139.5,11,True
+U248216,Control,Europe,Premium,650.0,13,0,83.60000000000001,11,True
+U825552,Control,Europe,Free,1742.0,8,0,77.2,8,True
+U955041,Control,APAC,Free,151.0,7,0,244.2,5,True
+U223348,Control,North America,Premium,515.0,10,0,94.8,6,True
+U341480,Control,North America,Free,1019.0,7,0,148.1,5,True
+U189771,Treatment,Europe,Free,296.0,8,0,36.699999999999996,4,True
+U241804,Control,Europe,Premium,1213.0,10,0,111.5,5,True
+U921391,Control,North America,Premium,1450.0,6,0,82.9,6,True
+U727303,Treatment,APAC,Free,48.0,12,0,61.800000000000004,7,True
+U708141,Control,North America,Free,1780.0,12,0,163.8,10,True
+U549368,Control,North America,Premium,978.0,13,0,213.4,7,True
+U503173,Treatment,Europe,Free,470.0,8,0,49.9,4,True
+U499638,Control,APAC,Free,199.0,13,0,177.6,9,True
+U518319,Treatment,APAC,Free,1320.0,11,0,450.59999999999997,9,True
+U168800,Treatment,LATAM,Free,256.0,13,0,154.2,9,True
+U213293,Control,Europe,Premium,977.0,14,0,80.8,11,True
+U203656,Treatment,LATAM,Free,265.0,13,0,166.9,10,True
+U307307,Treatment,LATAM,Free,697.0,11,0,216.0,9,True
+U862646,Treatment,North America,Free,1282.0,9,0,21.3,5,True
+U739350,Treatment,Europe,Free,475.0,13,0,186.8,10,True
+U849980,Treatment,APAC,Free,1772.0,8,0,123.3,5,True
+U736871,Treatment,Europe,Premium,1035.0,7,0,74.3,5,True
+U127647,Treatment,LATAM,Premium,297.0,13,0,138.1,9,True
+U611462,Control,Europe,Free,214.0,8,0,52.0,5,True
+U920145,Treatment,Europe,Free,370.0,8,0,447.6,6,True
+U644772,Treatment,North America,Free,673.0,10,0,106.1,6,True
+U838040,Treatment,LATAM,Free,1880.0,12,0,172.5,9,True
+U248952,Control,APAC,Premium,2108.0,11,1,500.2,10,False
+U312406,Control,North America,Free,461.0,6,0,151.3,6,True
+U865237,Treatment,Europe,Premium,450.0,8,0,69.4,5,True
+U761175,Treatment,North America,Premium,1153.0,11,0,116.10000000000001,9,True
+U247061,Control,North America,Free,1146.0,10,2,82.60000000000001,8,False
+U322945,Control,MEA,Premium,1593.0,12,0,161.8,8,True
+U926563,Control,Europe,Free,1621.0,11,0,207.7,8,True
+U513363,Treatment,Europe,Free,349.0,8,1,23.1,4,False
+U473625,Control,North America,Premium,175.0,7,0,153.7,4,True
+U452485,Treatment,MEA,Free,1045.0,10,0,65.6,8,True
+U753247,Control,North America,Premium,812.0,8,1,74.4,5,False
+U900350,Control,LATAM,Premium,96.0,13,0,420.1,8,True
+U811961,Control,North America,Free,171.0,14,0,66.4,9,True
+U143640,Treatment,North America,Premium,1011.0,11,0,70.0,8,True
+U112490,Control,LATAM,Free,,8,0,62.3,7,True
+U596819,Treatment,North America,Premium,1027.0,12,0,367.6,10,True
+U328504,Treatment,LATAM,Free,279.0,9,0,95.9,6,True
+U107713,Control,North America,Free,1078.0,10,0,63.7,7,True
+U738986,Treatment,LATAM,Free,884.0,6,1,32.4,3,False
+U972836,Control,APAC,Premium,1131.0,8,1,49.900000000000006,6,False
+U879951,Control,LATAM,Free,487.0,9,0,148.3,5,True
+U859708,Control,North America,Premium,408.0,7,0,473.7,4,True
+U320461,Control,LATAM,Free,198.0,6,0,115.8,5,True
+U764178,Treatment,MEA,Free,552.0,6,0,47.1,4,True
+U894204,Treatment,North America,Free,1410.0,12,0,148.3,8,True
+U252945,Treatment,North America,Free,1668.0,8,0,110.0,4,True
+U854945,Treatment,APAC,Premium,258.0,10,0,124.0,4,True
+U608051,Treatment,North America,Free,672.0,9,0,189.89999999999998,8,True
+U248997,Control,LATAM,Premium,1898.0,13,0,78.5,9,True
+U456021,Control,APAC,Premium,2063.0,13,0,261.4,8,True
+U163033,Control,North America,Free,535.0,8,0,68.5,3,True
+U408686,Treatment,Europe,Premium,1492.0,9,0,237.7,6,True
+U166627,Treatment,Europe,Premium,1329.0,12,0,266.5,12,True
+U468503,Control,Europe,Premium,1258.0,10,0,156.6,9,True
+U423869,Treatment,APAC,Free,147.0,10,0,77.5,8,True
+U127111,Treatment,North America,Premium,439.0,11,0,99.1,9,True
+U531161,Treatment,Europe,Premium,620.0,9,0,190.5,6,True
+U324223,Treatment,APAC,Free,607.0,12,0,154.5,8,True
+U543869,Treatment,North America,Premium,667.0,11,1,235.29999999999998,7,False
+U587580,Treatment,APAC,Free,2208.0,9,0,34.400000000000006,4,True
+U825854,Treatment,North America,Premium,549.0,10,0,251.5,9,True
+U294413,Control,Europe,Premium,913.0,11,0,119.10000000000001,6,True
+U119392,Treatment,North America,Premium,890.0,8,0,45.800000000000004,8,True
+U872639,Control,LATAM,Premium,673.0,9,0,166.6,8,True
+U590303,Treatment,APAC,Premium,273.0,10,0,268.5,8,True
+U405116,Control,APAC,Premium,741.0,11,0,32.8,7,True
+U771770,Control,MEA,Free,94.0,12,0,72.3,8,True
+U453530,Control,LATAM,Free,977.0,6,0,138.8,5,True
+U613549,Control,APAC,Free,76.0,6,0,362.2,5,True
+U596967,Control,Europe,Free,917.0,11,0,109.9,8,True
+U790341,Control,APAC,Premium,421.0,12,0,241.8,10,True
+U848097,Control,LATAM,Premium,307.0,9,0,141.9,7,True
+U108320,Control,APAC,Free,1165.0,10,0,156.3,9,True
+U347512,Treatment,North America,Free,501.0,12,0,170.0,9,True
+U770117,Treatment,Europe,Premium,713.0,8,0,82.39999999999999,7,True
+U653133,Treatment,LATAM,Free,153.0,12,0,317.40000000000003,11,True
+U591228,Control,North America,Premium,1748.0,14,0,77.6,13,True
+U764606,Control,North America,Premium,764.0,9,0,80.9,6,True
+U556470,Treatment,MEA,Free,763.0,11,0,159.9,5,True
+U639583,Control,Europe,Free,991.0,11,0,113.4,6,True
+U936085,Control,North America,Free,39.0,12,1,82.9,5,False
+U747157,Treatment,Europe,Free,1862.0,10,0,153.3,8,True
+U786711,Treatment,Europe,Free,534.0,7,0,79.9,5,True
+U339024,Control,LATAM,Free,1791.0,11,1,138.2,8,False
+U209459,Treatment,MEA,Free,519.0,11,0,105.60000000000001,9,True
+U475175,Control,MEA,Free,431.0,10,0,13.4,4,True
+U475199,Treatment,LATAM,Free,945.0,8,0,136.2,6,True
+U690191,Control,LATAM,Premium,2491.0,9,0,44.3,4,True
+U107050,Control,Europe,Free,1491.0,10,0,323.8,9,True
+U944295,Treatment,APAC,Premium,1018.0,9,1,201.2,7,False
+U515542,Control,North America,Free,935.0,5,0,58.400000000000006,2,True
+U942368,Treatment,North America,Free,736.0,9,0,33.1,5,True
+U399283,Control,MEA,Free,1739.0,11,0,62.1,7,True
+U116118,Treatment,APAC,Premium,1185.0,7,0,132.20000000000002,5,True
+U484237,Treatment,Europe,Free,194.0,9,0,130.5,8,True
+U977718,Control,LATAM,Free,309.0,11,1,234.1,8,False
+U366092,Treatment,Europe,Free,1043.0,14,0,183.70000000000002,12,True
+U636305,Control,Europe,Premium,263.0,9,0,132.6,5,True
+U878788,Control,North America,Free,761.0,10,0,58.6,8,True
+U866758,Control,North America,Free,1252.0,6,1,135.7,3,False
+U861514,Treatment,Europe,Premium,950.0,12,0,110.4,10,True
+U154467,Treatment,Europe,Free,227.0,13,0,348.9,10,True
+U980074,Treatment,Europe,Free,325.0,12,0,63.8,6,True
+U237975,Treatment,North America,Premium,971.0,11,0,110.6,8,True
+U850321,Treatment,MEA,Free,2320.0,12,0,136.9,9,True
+U757089,Control,LATAM,Free,649.0,11,0,119.6,6,True
+U228409,Treatment,APAC,Free,1281.0,10,0,237.79999999999998,8,True
+U403610,Treatment,North America,Free,956.0,13,0,282.8,9,True
+U418943,Control,LATAM,Premium,417.0,12,0,373.09999999999997,8,True
+U691710,Treatment,APAC,Premium,1290.0,12,0,212.4,7,True
+U424616,Control,Europe,Premium,148.0,10,0,297.6,6,True
+U924199,Control,North America,Free,1228.0,12,0,163.5,9,True
+U728654,Control,North America,Premium,997.0,10,0,140.1,7,True
+U715822,Control,North America,Premium,450.0,6,0,67.0,4,True
+U411235,Control,Europe,Free,285.0,12,0,98.4,8,True
+U546196,Treatment,Europe,Premium,483.0,12,0,138.1,9,True
+U557310,Treatment,North America,Premium,391.0,12,0,195.1,6,True
+U179844,Treatment,LATAM,Premium,572.0,8,0,54.7,4,True
+U807594,Control,North America,Free,524.0,7,0,42.0,5,True
+U126596,Control,Europe,Free,450.0,12,0,239.4,9,True
+U766964,Control,LATAM,Premium,141.0,8,0,137.6,8,True
+U212165,Treatment,North America,Premium,249.0,6,0,15.7,4,True
+U202490,Control,North America,Free,1428.0,14,0,310.8,7,True
+U237431,Treatment,North America,Free,461.0,11,0,141.6,7,True
+U383156,Treatment,North America,Premium,581.0,10,0,46.9,7,True
+U262906,Treatment,Europe,Free,502.0,12,0,59.0,7,True
+U598421,Treatment,North America,Free,1765.0,8,0,90.0,6,True
+U495853,Control,North America,Premium,383.0,12,0,61.3,7,True
+U400058,Treatment,MEA,Free,361.0,7,0,64.7,5,True
+U821891,Treatment,APAC,Free,1012.0,5,0,29.7,4,True
+U168485,Treatment,North America,Free,804.0,7,0,139.7,6,True
+U869765,Treatment,Europe,Premium,1031.0,12,0,780.7,9,True
+U843758,Treatment,Europe,Free,987.0,8,0,117.5,4,True
+U317297,Treatment,APAC,Premium,1313.0,7,0,279.5,5,True
+U228150,Control,APAC,Premium,221.0,6,0,78.8,5,True
+U911374,Treatment,North America,Premium,947.0,12,0,106.80000000000001,8,True
+U746058,Treatment,North America,Free,363.0,10,0,121.9,6,True
+U734164,Control,Europe,Free,,13,0,102.0,8,True
+U368127,Treatment,APAC,Free,983.0,12,0,126.7,11,True
+U489204,Control,APAC,Premium,944.0,8,0,133.1,5,True
+U889401,Treatment,North America,Premium,692.0,10,0,235.5,7,True
+U915180,Control,Europe,Premium,1328.0,11,0,215.0,7,True
+U247045,Control,North America,Free,365.0,9,0,121.9,8,True
+U144209,Treatment,LATAM,Free,1094.0,11,0,177.9,9,True
+U676747,Control,APAC,Premium,621.0,10,0,35.9,8,True
+U855821,Control,Europe,Free,657.0,9,0,84.7,7,True
+U939956,Control,North America,Premium,117.0,10,0,72.6,5,True
+U118475,Control,Europe,Free,1337.0,8,0,32.8,5,True
+U889356,Treatment,Europe,Premium,919.0,6,0,168.10000000000002,3,True
+U868710,Treatment,APAC,Premium,1066.0,6,0,83.0,5,True
+U218437,Control,Europe,Free,324.0,11,0,113.2,8,True
+U289362,Treatment,APAC,Free,846.0,11,0,28.0,5,True
+U863508,Control,North America,Premium,620.0,9,0,185.0,6,True
+U674469,Treatment,North America,Free,952.0,10,0,196.6,7,True
+U444772,Control,Europe,Free,819.0,9,0,359.40000000000003,5,True
+U338502,Control,North America,Free,1987.0,10,0,112.0,10,True
+U752227,Control,North America,Free,1604.0,13,0,161.8,11,True
+U921478,Treatment,LATAM,Premium,568.0,6,0,79.5,3,True
+U653738,Treatment,North America,Free,982.0,11,0,140.5,9,True
+U946057,Control,North America,Free,532.0,12,0,106.5,6,True
+U783921,Treatment,North America,Premium,1305.0,11,0,395.2,9,True
+U732610,Treatment,North America,Free,639.0,14,0,851.3,12,True
+U238406,Control,APAC,Free,477.0,11,1,188.1,6,False
+U931330,Treatment,MEA,Premium,838.0,6,0,637.6,3,True
+U725125,Treatment,North America,Premium,1525.0,12,0,151.0,10,True
+U897706,Control,APAC,Premium,1371.0,10,0,702.1,7,True
+U857045,Treatment,LATAM,Premium,499.0,10,0,413.6,7,True
+U164556,Control,MEA,Free,1877.0,12,0,329.8,10,True
+U519124,Treatment,Europe,Free,340.0,11,0,96.60000000000001,10,True
+U589216,Control,North America,Premium,433.0,11,0,160.3,5,True
+U687530,Treatment,Europe,Premium,1269.0,9,0,289.4,7,True
+U916531,Control,APAC,Premium,100.0,11,0,100.7,8,True
+U411342,Treatment,LATAM,Free,715.0,12,0,103.0,7,True
+U353693,Treatment,Europe,Free,566.0,8,0,13.3,4,True
+U560372,Control,North America,Free,1947.0,10,0,141.6,8,True
+U964801,Treatment,LATAM,Premium,290.0,9,0,72.7,7,True
+U541814,Treatment,APAC,Premium,318.0,12,0,170.8,8,True
+U858615,Treatment,Europe,Free,2118.0,7,0,486.40000000000003,5,True
+U244150,Control,LATAM,Free,571.0,8,0,398.6,6,True
+U906640,Treatment,Europe,Free,1486.0,11,0,42.6,8,True
+U554390,Control,Europe,Free,503.0,9,0,144.9,7,True
+U738435,Control,Europe,Premium,418.0,12,0,327.2,11,True
+U486982,Treatment,APAC,Premium,1534.0,14,0,140.1,6,True
+U689225,Treatment,MEA,Free,2446.0,14,0,154.0,9,True
+U246066,Treatment,Europe,Premium,1611.0,10,0,133.4,9,True
+U122295,Control,Europe,Premium,479.0,11,0,39.6,8,True
+U696361,Treatment,Europe,Free,692.0,5,0,33.9,5,True
+U139021,Treatment,North America,Free,331.0,14,0,159.5,11,True
+U372684,Control,North America,Free,380.0,8,0,74.10000000000001,7,True
+U876293,Treatment,North America,Free,364.0,12,0,109.3,12,True
+U399915,Control,Europe,Free,513.0,10,0,32.2,4,True
+U653383,Control,North America,Premium,774.0,10,0,104.3,7,True
+U244480,Treatment,Europe,Free,713.0,13,0,231.3,9,True
+U596633,Treatment,APAC,Free,1150.0,11,0,208.6,7,True
+U160830,Control,North America,Premium,803.0,10,0,64.6,4,True
+U775547,Control,LATAM,Free,1078.0,9,0,46.5,7,True
+U447604,Control,APAC,Premium,1194.0,11,0,102.8,7,True
+U512804,Treatment,Europe,Premium,485.0,13,0,184.5,11,True
+U963005,Control,North America,Premium,630.0,13,0,306.7,11,True
+U196337,Treatment,Europe,Premium,4000.0,6,0,56.6,5,True
+U992411,Treatment,Europe,Premium,454.0,10,0,520.0,9,True
+U795134,Control,Europe,Premium,1119.0,7,0,38.7,5,True
+U428901,Treatment,North America,Free,235.0,13,0,277.4,9,True
+U928742,Treatment,Europe,Free,1217.0,10,0,99.8,7,True
+U104914,Treatment,Europe,Free,397.0,6,0,126.8,5,True
+U181200,Control,North America,Free,731.0,8,0,262.7,6,True
+U964538,Control,LATAM,Free,200.0,8,1,139.5,6,False
+U729635,Control,North America,Free,679.0,8,0,56.699999999999996,5,True
+U207050,Treatment,Europe,Free,689.0,10,0,257.0,8,True
+U397514,Treatment,APAC,Free,612.0,9,0,345.9,7,True
+U885968,Control,North America,Free,959.0,2,0,0.0,0,True
+U208454,Control,LATAM,Premium,1450.0,10,0,281.9,7,True
+U285898,Treatment,Europe,Premium,317.0,11,0,258.0,9,True
+U311600,Control,Europe,Premium,624.0,12,0,133.4,7,True
+U684609,Control,APAC,Free,214.0,13,1,102.0,9,False
+U195878,Treatment,Europe,Premium,129.0,11,0,87.1,7,True
+U323269,Control,North America,Premium,796.0,6,0,29.4,5,True
+U461837,Control,APAC,Free,296.0,7,0,111.5,6,True
+U151386,Control,LATAM,Premium,708.0,10,0,93.69999999999999,6,True
+U813828,Control,LATAM,Free,818.0,8,0,47.5,6,True
+U556488,Treatment,North America,Premium,154.0,11,0,388.1,10,True
+U232939,Treatment,North America,Premium,907.0,7,0,94.0,5,True
+U553379,Treatment,LATAM,Free,1405.0,13,0,128.9,10,True
+U358192,Control,North America,Premium,1051.0,10,0,80.5,7,True
+U366116,Treatment,North America,Free,324.0,10,1,153.0,9,False
+U795016,Control,APAC,Free,676.0,10,0,68.3,6,True
+U332778,Treatment,North America,Free,731.0,7,0,35.7,4,True
+U472975,Control,North America,Free,632.0,10,0,114.80000000000001,5,True
+U314129,Treatment,North America,Free,225.0,13,0,171.8,11,True
+U177239,Control,Europe,Premium,369.0,14,0,61.6,8,True
+U133428,Control,LATAM,Free,592.0,14,0,241.0,11,True
+U863941,Control,APAC,Free,810.0,9,0,262.7,8,True
+U395969,Control,North America,Premium,452.0,13,1,214.8,9,False
+U556583,Control,North America,Free,113.0,10,0,99.3,7,True
+U805954,Treatment,Europe,Free,474.0,12,0,274.2,10,True
+U432327,Treatment,Europe,Premium,1985.0,12,0,81.0,10,True
+U614043,Control,Europe,Premium,911.0,1,0,0.0,0,True
+U232832,Treatment,MEA,Free,794.0,7,0,72.9,6,True
+U450977,Treatment,Europe,Free,364.0,13,0,400.1,10,True
+U498617,Treatment,Europe,Premium,492.0,7,0,34.9,3,True
+U885326,Treatment,MEA,Premium,104.0,13,0,74.8,10,True
+U241200,Treatment,North America,Free,344.0,10,0,193.7,6,True
+U553079,Treatment,MEA,Free,880.0,9,0,49.1,6,True
+U497755,Treatment,Europe,Free,798.0,11,0,589.2,8,True
+U865765,Treatment,Europe,Premium,419.0,12,0,169.4,6,True
+U111045,Control,MEA,Premium,632.0,12,0,122.0,8,True
+U802331,Control,Europe,Premium,713.0,9,0,101.4,6,True
+U221713,Control,Europe,Free,437.0,9,1,70.6,4,False
+U492149,Treatment,North America,Premium,947.0,13,0,104.1,10,True
+U493675,Control,LATAM,Premium,788.0,14,0,803.6,11,True
+U983773,Treatment,Europe,Free,506.0,11,0,76.6,8,True
+U818155,Treatment,North America,Premium,239.0,9,0,216.8,8,True
+U580631,Treatment,LATAM,Free,478.0,2,0,12.899999999999999,2,True
+U740702,Control,LATAM,Free,453.0,7,0,111.4,7,True
+U612721,Treatment,Europe,Premium,418.0,14,0,328.5,9,True
+U955813,Treatment,North America,Free,161.0,11,0,26.9,5,True
+U567591,Control,Europe,Premium,1654.0,11,0,51.4,4,True
+U663530,Treatment,North America,Free,1602.0,14,0,128.6,10,True
+U983905,Control,North America,Free,615.0,7,0,188.2,5,True
+U763367,Treatment,Europe,Free,807.0,12,0,85.3,8,True
+U220774,Treatment,North America,Free,936.0,12,0,208.7,10,True
+U205874,Control,North America,Free,623.0,7,0,41.2,3,True
+U234242,Control,LATAM,Premium,848.0,9,0,232.2,9,True
+U384580,Control,Europe,Free,1028.0,11,0,52.5,9,True
+U985770,Control,MEA,Free,767.0,9,0,156.0,6,True
+U964325,Treatment,APAC,Premium,1152.0,10,0,130.8,9,True
+U488416,Control,Europe,Free,407.0,6,0,52.900000000000006,2,True
+U327639,Control,MEA,Premium,675.0,11,0,90.3,9,True
+U370083,Treatment,APAC,Free,3207.0,5,0,61.6,4,True
+U899776,Treatment,Europe,Free,1332.0,11,0,105.7,8,True
+U630210,Treatment,LATAM,Premium,780.0,10,0,43.6,6,True
+U186483,Treatment,North America,Premium,318.0,11,1,33.3,7,False
+U323293,Control,LATAM,Premium,700.0,8,0,152.5,8,True
+U109634,Treatment,Europe,Free,1274.0,13,0,213.5,9,True
+U865261,Control,North America,Free,1106.0,11,0,178.9,8,True
+U562647,Treatment,North America,Premium,124.0,12,0,219.0,12,True
+U508687,Treatment,MEA,Premium,167.0,7,0,35.3,5,True
+U984957,Treatment,Europe,Premium,175.0,5,0,36.1,3,True
+U499254,Treatment,North America,Premium,946.0,13,0,244.1,10,True
+U798575,Treatment,North America,Premium,177.0,14,0,243.10000000000002,9,True
+U159755,Control,Europe,Free,306.0,12,0,189.2,8,True
+U142689,Treatment,APAC,Premium,606.0,9,0,162.4,8,True
+U399519,Treatment,APAC,Free,1415.0,8,0,54.0,3,True
+U101492,Treatment,Europe,Free,977.0,14,0,553.2,12,True
+U424849,Control,North America,Premium,553.0,10,0,1106.8000000000002,7,True
+U355626,Control,North America,Free,1174.0,7,0,62.5,3,True
+U346939,Treatment,Europe,Free,2358.0,5,0,163.7,4,True
+U292512,Control,APAC,Premium,705.0,8,0,119.3,8,True
+U620035,Control,LATAM,Premium,226.0,12,0,64.9,10,True
+U654368,Control,Europe,Free,315.0,12,0,57.2,8,True
+U529670,Treatment,Europe,Premium,313.0,8,0,133.3,7,True
+U891139,Control,Europe,Free,376.0,10,0,330.3,7,True
+U768304,Control,Europe,Premium,524.0,10,0,118.9,7,True
+U634304,Control,Europe,Free,827.0,6,1,37.2,6,False
+U333923,Treatment,LATAM,Free,195.0,6,1,38.9,4,False
+U180706,Treatment,Europe,Free,231.0,11,0,378.4,7,True
+U132851,Control,MEA,Free,1022.0,11,0,350.1,9,True
+U295422,Control,Europe,Free,455.0,7,0,66.3,4,True
+U989396,Treatment,North America,Free,342.0,7,0,48.2,4,True
+U901172,Control,North America,Premium,570.0,11,0,69.6,5,True
+U848336,Treatment,Europe,Free,1577.0,10,0,283.9,6,True
+U142566,Control,Europe,Free,1118.0,12,0,232.7,10,True
+U405016,Treatment,Europe,Premium,1067.0,11,0,120.2,9,True
+U920464,Control,LATAM,Premium,1937.0,10,0,151.2,4,True
+U244689,Treatment,North America,Premium,854.0,8,1,420.5,6,False
+U680469,Control,LATAM,Free,2051.0,4,0,56.4,4,True
+U459886,Treatment,LATAM,Free,2156.0,11,0,88.9,10,True
+U195038,Treatment,Europe,Premium,201.0,11,0,144.6,7,True
+U463910,Treatment,Europe,Premium,151.0,9,0,50.8,5,True
+U614638,Control,North America,Free,295.0,8,0,21.8,4,True
+U965165,Control,Europe,Premium,1476.0,8,0,64.2,8,True
+U987982,Treatment,APAC,Premium,579.0,10,0,38.7,8,True
+U154121,Treatment,APAC,Premium,526.0,9,0,328.59999999999997,7,True
+U878576,Control,Europe,Free,1195.0,8,1,48.0,8,False
+U252063,Control,North America,Premium,437.0,6,0,127.5,4,True
+U281565,Control,LATAM,Free,779.0,9,0,37.5,5,True
+U575967,Treatment,LATAM,Premium,1022.0,10,0,268.09999999999997,6,True
+U389042,Treatment,Europe,Free,319.0,12,0,122.0,10,True
+U640193,Treatment,APAC,Free,259.0,13,0,66.7,9,True
+U930076,Treatment,North America,Free,702.0,11,0,265.2,8,True
+U813143,Control,North America,Premium,768.0,13,0,223.5,6,True
+U577294,Control,North America,Premium,1134.0,8,0,63.6,6,True
+U354471,Control,North America,Premium,289.0,6,0,118.5,5,True
+U310351,Treatment,APAC,Premium,385.0,12,1,100.6,10,False
+U542573,Control,Europe,Premium,2142.0,9,0,115.7,4,True
+U113083,Control,North America,Premium,1313.0,13,0,233.0,7,True
+U858463,Control,Europe,Free,620.0,12,0,83.8,9,True
+U579334,Control,Europe,Premium,1453.0,5,0,61.3,4,True
+U930583,Treatment,Europe,Free,290.0,6,0,22.6,2,True
+U963669,Control,North America,Free,568.0,10,0,213.0,9,True
+U104042,Control,LATAM,Free,763.0,8,1,215.9,8,False
+U888008,Treatment,North America,Free,520.0,11,1,121.2,6,False
+U218646,Control,APAC,Premium,534.0,8,0,112.1,6,True
+U855075,Control,North America,Premium,1096.0,6,0,56.7,5,True
+U839785,Control,LATAM,Free,1325.0,9,0,330.8,8,True
+U785784,Treatment,APAC,Premium,478.0,11,0,92.1,5,True
+U137026,Control,North America,Free,212.0,13,0,208.2,8,True
+U487780,Treatment,North America,Free,172.0,12,0,141.6,8,True
+U822065,Treatment,MEA,Free,93.0,8,0,126.39999999999999,4,True
+U533651,Treatment,Europe,Free,1916.0,6,0,49.1,4,True
+U845830,Control,LATAM,Free,1099.0,7,0,140.8,6,True
+U247710,Treatment,North America,Free,940.0,4,0,75.8,2,True
+U563684,Control,North America,Free,431.0,6,0,14.7,2,True
+U791618,Control,Europe,Free,429.0,9,1,100.5,4,False
+U188912,Treatment,APAC,Premium,1354.0,13,0,215.3,9,True
+U563128,Control,North America,Free,152.0,7,1,452.6,6,False
+U685109,Control,APAC,Free,495.0,8,2,47.900000000000006,4,False
+U530404,Control,LATAM,Free,1484.0,11,0,69.6,7,True
+U482152,Control,North America,Free,494.0,10,0,265.1,8,True
+U272941,Control,North America,Free,1061.0,11,0,177.10000000000002,10,True
+U423360,Treatment,North America,Free,639.0,5,0,310.4,4,True
+U995631,Treatment,Europe,Premium,33.0,10,0,150.5,5,True
+U182357,Control,LATAM,Premium,619.0,13,0,97.3,9,True
+U802553,Treatment,Europe,Premium,712.0,10,0,134.8,6,True
+U456802,Control,North America,Premium,584.0,9,0,28.9,4,True
+U841038,Control,LATAM,Free,248.0,10,0,137.6,8,True
+U307841,Control,Europe,Free,589.0,7,0,130.7,6,True
+U925594,Control,Europe,Free,100.0,13,0,415.7,11,True
+U160701,Control,Europe,Free,490.0,8,0,203.9,8,True
+U126279,Control,North America,Free,1119.0,11,0,152.4,8,True
+U218299,Control,LATAM,Free,1848.0,10,0,559.3,6,True
+U623553,Treatment,Europe,Premium,1653.0,3,0,34.1,3,True
+U563131,Control,Europe,Free,283.0,8,0,42.6,6,True
+U940432,Control,North America,Free,180.0,8,0,132.8,7,True
+U548826,Control,Europe,Premium,763.0,9,0,323.0,8,True
+U476790,Treatment,LATAM,Free,679.0,11,0,209.3,11,True
+U522215,Control,Europe,Premium,1008.0,10,1,199.7,7,False
+U640853,Treatment,APAC,Premium,402.0,10,0,72.8,7,True
+U921959,Control,APAC,Premium,694.0,8,0,64.89999999999999,7,True
+U859530,Control,North America,Free,667.0,6,0,37.6,5,True
+U521013,Treatment,LATAM,Free,503.0,11,0,126.3,5,True
+U569690,Control,Europe,Premium,141.0,5,0,33.1,4,True
+U960374,Control,MEA,Premium,1108.0,13,0,211.1,8,True
+U264796,Control,North America,Premium,767.0,11,0,272.3,8,True
+U958247,Treatment,North America,Free,1161.0,8,0,68.19999999999999,6,True
+U597885,Treatment,Europe,Free,1353.0,12,0,33.2,8,True
+U926726,Treatment,North America,Free,625.0,9,0,30.599999999999998,6,True
+U467071,Treatment,LATAM,Free,1113.0,6,0,353.3,5,True
+U553351,Control,Europe,Free,1877.0,10,0,122.5,6,True
+U619018,Treatment,North America,Premium,2275.0,13,0,318.9,7,True
+U759979,Control,Europe,Free,835.0,11,0,78.5,9,True
+U225414,Treatment,APAC,Premium,882.0,11,0,144.2,7,True
+U226758,Control,APAC,Premium,825.0,5,0,31.5,4,True
+U336231,Control,Europe,Free,984.0,7,0,47.6,5,True
+U309127,Treatment,North America,Free,1314.0,8,0,15.8,3,True
+U540303,Control,North America,Premium,813.0,12,0,377.90000000000003,9,True
+U599745,Treatment,APAC,Free,2191.0,3,0,20.1,2,True
+U749397,Control,LATAM,Free,1993.0,11,0,54.8,7,True
+U659627,Treatment,Europe,Premium,711.0,8,0,108.4,6,True
+U475711,Treatment,APAC,Premium,708.0,11,0,238.5,7,True
+U281645,Control,North America,Premium,474.0,9,0,110.89999999999999,7,True
+U235985,Treatment,LATAM,Premium,1021.0,11,0,155.2,10,True
+U206667,Treatment,North America,Free,538.0,8,0,158.5,5,True
+U171387,Treatment,North America,Premium,457.0,6,0,101.2,5,True
+U334297,Control,Europe,Premium,1005.0,14,0,325.2,12,True
+U657205,Treatment,Europe,Premium,269.0,6,0,44.0,5,True
+U951122,Treatment,MEA,Premium,1329.0,10,0,111.5,8,True
+U905739,Control,Europe,Premium,1033.0,12,0,75.1,8,True
+U703209,Control,APAC,Premium,1926.0,12,0,83.6,9,True
+U584571,Control,LATAM,Free,846.0,10,0,48.3,5,True
+U642217,Treatment,LATAM,Premium,1145.0,7,1,224.3,5,False
+U997754,Control,MEA,Free,1247.0,11,1,58.5,9,False
+U548080,Treatment,Europe,Premium,1567.0,13,0,249.10000000000002,11,True
+U493854,Treatment,Europe,Premium,780.0,8,1,116.8,7,False
+U713410,Control,North America,Premium,471.0,7,0,65.9,5,True
+U177439,Control,North America,Free,860.0,7,0,24.700000000000003,3,True
+U386822,Treatment,APAC,Free,1328.0,13,0,639.6,10,True
+U813768,Control,Europe,Free,1447.0,11,0,131.5,8,True
+U584926,Treatment,Europe,Free,142.0,12,0,52.6,6,True
+U838896,Treatment,North America,Free,3530.0,12,0,79.0,6,True
+U530835,Treatment,Europe,Premium,,14,0,56.5,8,True
+U798242,Control,LATAM,Free,1158.0,11,1,145.9,7,False
+U622170,Treatment,North America,Premium,1684.0,4,0,21.799999999999997,2,True
+U170187,Treatment,APAC,Free,663.0,7,1,155.4,5,False
+U411755,Control,LATAM,Premium,1485.0,8,0,51.8,4,True
+U956868,Treatment,APAC,Premium,141.0,14,0,163.3,9,True
+U859820,Treatment,North America,Premium,1521.0,6,0,57.1,6,True
+U960845,Treatment,LATAM,Premium,1400.0,9,1,147.6,8,False
+U173537,Control,North America,Premium,937.0,10,0,31.1,5,True
+U202747,Control,Europe,Premium,1331.0,7,0,118.7,6,True
+U984011,Control,LATAM,Premium,2028.0,11,0,79.7,6,True
+U164710,Control,LATAM,Free,1719.0,6,0,47.1,6,True
+U259366,Control,North America,Free,693.0,10,0,241.70000000000002,6,True
+U777804,Treatment,APAC,Premium,854.0,5,0,36.5,4,True
+U521354,Control,North America,Free,607.0,8,0,43.6,3,True
+U215018,Treatment,Europe,Free,549.0,9,0,150.1,6,True
+U444128,Control,MEA,Premium,1242.0,7,1,106.8,5,False
+U231886,Control,Europe,Free,602.0,9,0,223.0,6,True
+U426951,Control,APAC,Premium,1240.0,9,0,52.9,3,True
+U281924,Control,Europe,Premium,663.0,10,0,260.4,8,True
+U244952,Treatment,APAC,Premium,737.0,5,0,67.6,4,True
+U592575,Treatment,LATAM,Premium,362.0,9,0,87.7,7,True
+U472799,Treatment,LATAM,Premium,1219.0,5,0,56.300000000000004,3,True
+U599307,Control,North America,Premium,132.0,13,0,188.4,9,True
+U695996,Treatment,LATAM,Premium,1559.0,6,0,146.9,4,True
+U805572,Control,North America,Free,2745.0,13,0,124.9,10,True
+U180887,Treatment,MEA,Premium,755.0,10,0,77.8,8,True
+U126809,Treatment,North America,Premium,731.0,11,0,128.20000000000002,8,True
+U941601,Control,North America,Free,183.0,7,0,28.4,3,True
+U856130,Control,APAC,Free,482.0,13,0,154.5,12,True
+U962307,Control,North America,Premium,1341.0,8,0,8.2,4,True
+U942764,Control,Europe,Free,1470.0,10,0,62.8,8,True
+U551651,Treatment,LATAM,Premium,826.0,7,0,89.0,4,True
+U370513,Treatment,North America,Free,1288.0,13,0,105.8,10,True
+U149452,Treatment,North America,Free,369.0,10,0,489.90000000000003,8,True
+U664931,Control,Europe,Premium,966.0,9,0,148.6,7,True
+U744386,Treatment,North America,Free,1826.0,12,0,119.1,8,True
+U672636,Control,North America,Free,1099.0,8,0,27.8,5,True
+U314906,Treatment,North America,Premium,2008.0,14,0,449.7,14,True
+U696443,Control,Europe,Free,2048.0,11,1,532.6,8,False
+U867785,Control,Europe,Free,1010.0,12,0,735.0,12,True
+U749558,Treatment,North America,Premium,11.0,13,0,202.0,11,True
+U709793,Control,LATAM,Premium,,11,0,87.60000000000001,9,True
+U993982,Control,LATAM,Premium,246.0,10,0,67.3,7,True
+U501078,Treatment,North America,Free,39.0,13,0,179.60000000000002,10,True
+U717722,Control,Europe,Free,112.0,4,0,64.7,3,True
+U348608,Treatment,APAC,Premium,1518.0,10,0,392.1,7,True
+U106569,Treatment,Europe,Premium,1016.0,12,0,131.70000000000002,6,True
+U204077,Treatment,Europe,Free,842.0,11,0,135.7,7,True
+U720464,Treatment,Europe,Premium,1084.0,12,0,311.5,8,True
+U440996,Treatment,North America,Free,120.0,12,0,67.1,7,True
+U615490,Treatment,APAC,Premium,605.0,10,0,186.0,6,True
+U658021,Treatment,APAC,Premium,423.0,8,0,89.6,4,True
+U851982,Treatment,APAC,Premium,796.0,12,0,159.2,10,True
+U578680,Control,North America,Premium,817.0,12,0,99.8,7,True
+U743202,Control,Europe,Free,1052.0,7,0,54.2,6,True
+U657228,Treatment,North America,Premium,1164.0,13,0,599.2,8,True
+U833900,Control,Europe,Free,127.0,12,0,399.0,6,True
+U648516,Control,Europe,Premium,612.0,8,0,103.3,7,True
+U517661,Control,LATAM,Premium,720.0,10,0,77.4,6,True
+U276825,Treatment,North America,Free,239.0,12,0,46.6,6,True
+U202071,Control,APAC,Free,216.0,12,0,282.20000000000005,10,True
+U956005,Treatment,North America,Free,113.0,5,0,47.0,4,True
+U762783,Treatment,North America,Free,187.0,13,0,104.3,7,True
+U642324,Treatment,APAC,Free,1283.0,13,0,181.70000000000002,10,True
+U787594,Control,LATAM,Premium,152.0,12,0,80.2,6,True
+U442981,Treatment,Europe,Free,181.0,10,0,90.9,8,True
+U474419,Treatment,Europe,Premium,772.0,10,0,102.6,6,True
+U798778,Control,North America,Premium,964.0,11,0,33.7,5,True
+U669870,Treatment,North America,Premium,703.0,8,0,65.9,5,True
+U475665,Control,Europe,Free,285.0,13,0,309.2,9,True
+U651511,Treatment,Europe,Premium,221.0,6,0,20.4,3,True
+U343268,Control,LATAM,Premium,757.0,14,0,474.7,10,True
+U673355,Treatment,North America,Premium,646.0,3,0,30.5,1,True
+U211061,Treatment,LATAM,Premium,526.0,12,0,61.400000000000006,2,True
+U854425,Control,APAC,Premium,1245.0,14,0,345.7,13,True
+U151273,Treatment,North America,Free,615.0,10,0,154.3,8,True
+U766596,Control,North America,Premium,202.0,8,0,36.8,6,True
+U953959,Treatment,Europe,Free,529.0,7,0,59.4,7,True
+U207950,Treatment,APAC,Premium,1041.0,2,0,23.799999999999997,2,True
+U248638,Control,LATAM,Free,586.0,9,0,211.6,7,True
+U531686,Control,LATAM,Free,1028.0,9,0,56.800000000000004,6,True
+U749153,Treatment,Europe,Free,1172.0,14,0,332.4,10,True
+U841238,Control,North America,Free,616.0,8,0,30.800000000000004,5,True
+U631532,Treatment,Europe,Premium,701.0,8,0,52.2,4,True
+U507883,Treatment,North America,Free,558.0,8,0,267.9,7,True
+U338123,Treatment,LATAM,Premium,1044.0,7,0,69.8,5,True
+U537844,Control,North America,Free,544.0,13,0,219.4,11,True
+U555500,Treatment,North America,Premium,974.0,11,0,156.2,9,True
+U712893,Treatment,Europe,Free,827.0,4,1,3.5,4,False
+U851379,Control,Europe,Free,111.0,12,0,66.89999999999999,6,True
+U768097,Control,LATAM,Free,1011.0,11,0,138.8,8,True
+U317122,Control,Europe,Premium,772.0,8,0,82.7,6,True
+U308791,Control,APAC,Premium,1600.0,13,0,110.2,8,True
+U861620,Treatment,APAC,Premium,250.0,14,0,60.400000000000006,11,True
+U804040,Control,APAC,Free,836.0,12,0,36.8,8,True
+U576591,Treatment,LATAM,Free,485.0,11,0,368.3,9,True
+U358413,Control,LATAM,Free,126.0,6,0,104.2,4,True
+U214920,Control,LATAM,Free,87.0,9,0,31.7,6,True
+U552266,Control,Europe,Premium,,6,0,41.1,2,True
+U715912,Treatment,Europe,Free,838.0,5,0,52.2,4,True
+U891212,Treatment,Europe,Premium,600.0,11,0,106.4,9,True
+U626696,Control,North America,Premium,168.0,7,0,31.0,6,True
+U668143,Treatment,North America,Free,1746.0,9,0,112.1,9,True
+U766893,Control,APAC,Free,387.0,10,0,177.8,7,True
+U140601,Control,North America,Free,867.0,7,0,68.4,4,True
+U111206,Control,Europe,Free,750.0,5,0,140.8,5,True
+U546408,Treatment,LATAM,Free,2293.0,12,0,64.7,10,True
+U267712,Treatment,North America,Premium,688.0,11,0,103.9,6,True
+U521224,Treatment,APAC,Free,,8,0,64.4,6,True
+U158876,Control,North America,Premium,847.0,12,0,139.5,9,True
+U172575,Control,APAC,Premium,914.0,8,0,109.6,6,True
+U319981,Treatment,APAC,Premium,3335.0,12,0,132.7,10,True
+U435829,Control,North America,Premium,679.0,11,0,31.8,9,True
+U367475,Treatment,North America,Free,242.0,9,0,349.7,8,True
+U322437,Treatment,Europe,Free,527.0,13,0,103.5,8,True
+U361601,Control,Europe,Free,846.0,10,0,65.6,6,True
+U362302,Treatment,North America,Premium,959.0,9,0,188.4,5,True
+U598386,Treatment,MEA,Premium,152.0,9,0,50.7,7,True
+U281450,Control,North America,Free,478.0,10,0,106.60000000000001,6,True
+U730385,Treatment,APAC,Free,2207.0,9,0,64.9,7,True
+U821040,Treatment,North America,Free,325.0,13,0,164.1,6,True
+U597481,Control,MEA,Free,1264.0,12,0,59.800000000000004,8,True
+U321814,Treatment,North America,Premium,541.0,11,0,48.9,7,True
+U146650,Control,Europe,Free,710.0,12,0,357.0,6,True
+U333185,Treatment,Europe,Free,173.0,10,0,38.3,7,True
+U489225,Treatment,North America,Free,583.0,8,0,91.2,4,True
+U925590,Treatment,APAC,Free,839.0,8,0,106.9,5,True
+U500943,Control,North America,Free,686.0,6,0,22.3,4,True
+U287748,Treatment,Europe,Premium,611.0,11,0,55.2,8,True
+U953441,Control,Europe,Free,1048.0,8,0,130.1,7,True
+U593127,Control,LATAM,Premium,220.0,14,0,73.0,11,True
+U214842,Control,North America,Free,867.0,6,0,60.2,5,True
+U549527,Treatment,North America,Free,78.0,6,0,18.1,3,True
+U686610,Control,North America,Free,1506.0,7,1,276.1,6,False
+U530362,Control,Europe,Free,627.0,8,0,171.1,6,True
+U445088,Treatment,North America,Free,1208.0,10,0,89.1,5,True
+U553229,Control,MEA,Free,24.0,10,0,43.3,7,True
+U933032,Control,Europe,Premium,1094.0,13,0,160.2,9,True
+U103601,Control,LATAM,Premium,376.0,6,0,52.9,6,True
+U896415,Control,Europe,Premium,713.0,2,0,54.400000000000006,2,True
+U638267,Treatment,North America,Free,1106.0,12,0,66.6,12,True
+U249125,Control,Europe,Premium,665.0,12,0,69.9,9,True
+U185325,Control,North America,Premium,1017.0,7,0,196.6,6,True
+U404100,Treatment,Europe,Free,547.0,13,0,221.8,10,True
+U731460,Treatment,Europe,Free,1585.0,11,0,64.8,7,True
+U771545,Treatment,Europe,Free,626.0,5,0,67.6,5,True
+U352525,Treatment,MEA,Premium,635.0,6,0,38.8,4,True
+U773660,Treatment,North America,Free,644.0,7,0,59.800000000000004,4,True
+U466470,Control,Europe,Free,699.0,9,0,149.7,7,True
+U328471,Treatment,North America,Premium,231.0,12,0,544.8,8,True
+U958324,Treatment,Europe,Free,316.0,9,0,112.7,7,True
+U140300,Control,LATAM,Premium,1329.0,13,0,78.0,8,True
+U639807,Control,North America,Premium,1207.0,8,0,13.7,4,True
+U671443,Control,Europe,Premium,1156.0,7,0,27.5,3,True
+U838074,Treatment,Europe,Premium,954.0,10,0,219.9,9,True
+U185364,Treatment,North America,Free,469.0,10,0,75.3,6,True
+U980871,Treatment,MEA,Premium,431.0,4,0,37.9,3,True
+U218656,Control,Europe,Premium,677.0,12,0,159.5,7,True
+U785783,Control,APAC,Premium,1468.0,10,0,335.0,8,True
+U630295,Control,Europe,Free,805.0,9,0,167.0,8,True
+U152189,Treatment,MEA,Free,302.0,5,0,32.9,2,True
+U687103,Treatment,North America,Free,187.0,12,0,103.80000000000001,6,True
+U495296,Treatment,Europe,Free,1233.0,12,0,244.0,10,True
+U491796,Treatment,APAC,Premium,1776.0,7,0,45.9,5,True
+U796470,Treatment,Europe,Premium,144.0,11,0,87.60000000000001,8,True
+U960771,Treatment,Europe,Premium,1260.0,10,0,161.89999999999998,8,True
+U974066,Control,MEA,Premium,938.0,6,0,61.4,4,True
+U926003,Control,Europe,Free,365.0,10,0,182.2,8,True
+U175847,Control,LATAM,Free,812.0,14,0,261.9,11,True
+U220409,Control,LATAM,Free,260.0,7,0,312.1,7,True
+U692316,Control,APAC,Free,590.0,12,0,110.9,9,True
+U179781,Control,APAC,Free,705.0,9,0,98.2,5,True
+U930476,Treatment,Europe,Free,1575.0,5,1,100.4,3,False
+U769088,Control,North America,Free,568.0,10,0,212.7,5,True
+U286002,Treatment,North America,Premium,400.0,8,0,43.5,6,True
+U404351,Treatment,LATAM,Free,889.0,11,0,105.1,7,True
+U979256,Treatment,APAC,Free,1036.0,12,0,99.8,8,True
+U586550,Treatment,Europe,Free,388.0,13,0,189.70000000000002,11,True
+U570888,Control,North America,Premium,292.0,9,0,122.39999999999999,7,True
+U763689,Treatment,North America,Premium,314.0,11,0,59.800000000000004,6,True
+U317872,Control,Europe,Free,1579.0,12,0,97.1,7,True
+U474977,Treatment,APAC,Free,1005.0,10,0,33.8,7,True
+U171107,Control,North America,Premium,540.0,8,0,55.4,6,True
+U136780,Control,LATAM,Premium,1409.0,10,0,182.70000000000002,9,True
+U266966,Treatment,APAC,Premium,385.0,7,0,35.6,3,True
+U940688,Treatment,MEA,Free,657.0,7,0,88.1,4,True
+U180788,Control,North America,Premium,256.0,9,0,92.6,5,True
+U140189,Treatment,MEA,Premium,1368.0,10,0,73.3,9,True
+U546546,Control,LATAM,Free,360.0,10,0,225.5,7,True
+U428884,Treatment,APAC,Premium,367.0,8,0,84.5,7,True
+U906344,Control,North America,Free,903.0,11,1,714.3,5,False
+U970760,Control,Europe,Premium,69.0,9,0,61.7,5,True
+U171891,Control,LATAM,Free,207.0,8,0,24.6,5,True
+U614054,Control,Europe,Free,1131.0,11,0,109.8,10,True
+U427716,Control,Europe,Premium,310.0,12,0,428.2,6,True
+U199768,Control,Europe,Premium,2773.0,9,0,100.6,6,True
+U183763,Control,Europe,Free,782.0,6,0,66.7,5,True
+U763187,Control,North America,Premium,133.0,10,0,201.4,7,True
+U779653,Treatment,Europe,Free,1835.0,8,0,128.3,8,True
+U500958,Control,North America,Free,782.0,10,0,304.2,7,True
+U521503,Treatment,APAC,Premium,601.0,9,0,246.4,7,True
+U789722,Treatment,MEA,Free,780.0,9,0,165.29999999999998,7,True
+U117517,Control,North America,Free,132.0,9,1,354.8,6,False
+U525758,Treatment,North America,Premium,674.0,11,1,44.1,6,False
+U521399,Control,North America,Free,330.0,9,0,52.2,5,True
+U900153,Control,Europe,Free,643.0,12,0,69.7,6,True
+U666628,Treatment,APAC,Free,479.0,11,2,850.0,9,False
+U671238,Treatment,Europe,Premium,751.0,8,0,294.0,5,True
+U753649,Treatment,North America,Free,540.0,10,0,117.9,5,True
+U183876,Control,North America,Free,455.0,3,0,5.4,2,True
+U792045,Treatment,North America,Premium,299.0,9,0,91.80000000000001,7,True
+U214464,Control,APAC,Free,139.0,8,0,39.4,5,True
+U174044,Control,LATAM,Free,109.0,11,0,95.1,10,True
+U905381,Control,Europe,Premium,214.0,13,0,213.7,6,True
+U737417,Treatment,Europe,Premium,1072.0,12,0,125.1,9,True
+U539178,Control,MEA,Free,284.0,9,0,78.1,7,True
+U686664,Treatment,Europe,Premium,396.0,8,0,405.9,5,True
+U126036,Treatment,APAC,Premium,399.0,7,0,40.3,6,True
+U744678,Treatment,APAC,Free,485.0,9,0,171.20000000000002,8,True
+U607213,Treatment,Europe,Premium,948.0,8,1,15.8,4,False
+U299866,Treatment,APAC,Premium,535.0,10,0,114.5,9,True
+U747452,Control,North America,Premium,1211.0,11,0,87.0,6,True
+U969875,Control,LATAM,Premium,216.0,10,0,159.2,10,True
+U651533,Treatment,North America,Premium,1126.0,9,0,87.69999999999999,6,True
+U694884,Control,Europe,Premium,1695.0,4,0,57.6,3,True
+U662156,Control,North America,Premium,667.0,11,0,131.5,8,True
+U321079,Control,North America,Premium,266.0,12,0,256.7,9,True
+U229129,Control,North America,Premium,961.0,11,0,89.0,7,True
+U659803,Control,Europe,Premium,676.0,8,0,137.20000000000002,6,True
+U518026,Control,Europe,Premium,846.0,13,0,131.8,10,True
+U281635,Treatment,Europe,Free,1235.0,11,0,114.7,9,True
+U683719,Control,Europe,Free,504.0,9,0,53.7,6,True
+U309888,Treatment,MEA,Premium,443.0,5,0,52.0,4,True
+U261017,Treatment,MEA,Free,3122.0,9,1,312.2,8,False
+U237951,Control,North America,Premium,970.0,9,0,194.3,8,True
+U318843,Treatment,Europe,Premium,1382.0,13,0,89.6,9,True
+U910759,Treatment,LATAM,Premium,1187.0,7,0,139.4,5,True
+U547976,Treatment,LATAM,Free,1393.0,8,0,86.3,7,True
+U311345,Control,Europe,Premium,867.0,5,0,44.9,4,True
+U578428,Control,LATAM,Free,1283.0,11,0,57.1,7,True
+U246234,Control,North America,Free,398.0,8,1,132.8,3,False
+U851068,Treatment,Europe,Free,135.0,9,0,62.0,5,True
+U837164,Treatment,LATAM,Free,318.0,13,0,439.8,8,True
+U131606,Treatment,LATAM,Free,604.0,9,0,76.3,7,True
+U319214,Treatment,APAC,Premium,545.0,12,0,58.3,6,True
+U474258,Treatment,North America,Premium,679.0,12,0,451.4,9,True
+U807106,Treatment,North America,Free,379.0,7,0,131.3,6,True
+U538265,Control,North America,Free,82.0,12,0,245.7,7,True
+U865479,Treatment,North America,Free,493.0,12,0,193.2,11,True
+U225484,Control,North America,Premium,191.0,10,0,40.3,4,True
+U415072,Control,Europe,Premium,658.0,11,0,446.8,9,True
+U533312,Treatment,Europe,Free,896.0,10,0,64.8,7,True
+U797410,Treatment,LATAM,Free,485.0,5,0,14.6,3,True
+U867665,Control,Europe,Free,251.0,10,0,54.300000000000004,4,True
+U200693,Control,North America,Premium,705.0,9,1,93.1,5,False
+U511683,Control,LATAM,Free,3231.0,12,0,33.5,7,True
+U800401,Control,North America,Free,969.0,10,0,204.7,9,True
+U487690,Control,APAC,Free,1020.0,12,0,253.3,10,True
+U397382,Treatment,North America,Free,446.0,10,0,497.8,9,True
+U745528,Treatment,Europe,Free,339.0,7,0,228.4,5,True
+U669659,Control,APAC,Free,1395.0,9,0,88.1,6,True
+U515414,Control,Europe,Premium,49.0,14,0,333.9,10,True
+U374512,Control,LATAM,Free,369.0,9,0,99.9,4,True
+U870847,Control,LATAM,Free,1948.0,7,0,54.2,5,True
+U401143,Treatment,North America,Premium,628.0,3,0,19.3,3,True
+U912574,Treatment,LATAM,Free,154.0,14,0,108.8,8,True
+U863680,Treatment,APAC,Premium,915.0,9,0,187.5,7,True
+U160339,Control,MEA,Premium,488.0,12,0,92.5,8,True
+U526743,Treatment,Europe,Free,119.0,11,0,49.6,9,True
+U760016,Control,Europe,Premium,796.0,10,0,127.4,7,True
+U101379,Control,APAC,Premium,713.0,11,0,88.0,8,True
+U373610,Treatment,Europe,Premium,683.0,9,0,196.4,8,True
+U145786,Treatment,North America,Free,960.0,10,0,571.3,8,True
+U979935,Treatment,North America,Free,236.0,8,0,184.0,6,True
+U136907,Treatment,North America,Free,855.0,10,0,48.8,6,True
+U700305,Treatment,Europe,Premium,751.0,13,0,64.6,10,True
+U235320,Treatment,North America,Premium,1376.0,6,1,125.2,5,False
+U768443,Control,North America,Free,365.0,11,0,51.5,8,True
+U394752,Control,North America,Free,1539.0,6,0,87.9,6,True
+U202114,Control,MEA,Free,1173.0,12,0,209.2,6,True
+U314218,Control,North America,Free,609.0,11,0,51.1,7,True
+U437068,Control,North America,Premium,683.0,12,1,161.20000000000002,9,False
+U341353,Control,Europe,Free,55.0,9,0,158.2,6,True
+U870167,Treatment,North America,Premium,669.0,10,0,287.3,9,True
+U411476,Treatment,MEA,Premium,1118.0,10,0,28.5,5,True
+U121288,Treatment,APAC,Premium,540.0,9,1,44.1,6,False
+U348103,Control,Europe,Premium,1374.0,11,1,124.0,10,False
+U944871,Treatment,Europe,Free,926.0,12,0,302.5,10,True
+U204041,Control,Europe,Premium,2336.0,4,0,40.0,4,True
+U370583,Control,North America,Premium,387.0,11,0,36.3,8,True
+U787422,Control,North America,Free,1046.0,10,1,92.6,6,False
+U335526,Control,North America,Free,196.0,7,0,180.0,6,True
+U102917,Control,North America,Free,579.0,11,0,115.2,8,True
+U804306,Treatment,Europe,Free,964.0,9,0,169.4,7,True
+U375129,Treatment,North America,Free,,6,0,102.4,5,True
+U951732,Treatment,North America,Free,507.0,10,1,34.7,5,False
+U397170,Control,Europe,Premium,1473.0,12,0,119.5,9,True
+U924904,Treatment,Europe,Free,1687.0,12,0,133.4,10,True
+U836071,Treatment,North America,Free,391.0,11,0,199.4,7,True
+U395207,Control,North America,Free,593.0,12,0,173.9,9,True
+U798248,Treatment,North America,Free,546.0,11,0,106.2,8,True
+U872338,Control,North America,Premium,445.0,10,0,230.3,9,True
+U646058,Control,APAC,Free,1618.0,11,0,88.1,7,True
+U101493,Control,APAC,Free,1606.0,8,0,31.799999999999997,4,True
+U971113,Treatment,Europe,Free,561.0,4,0,76.7,3,True
+U598265,Control,Europe,Free,1043.0,8,0,114.8,6,True
+U258633,Control,LATAM,Premium,1363.0,5,0,59.800000000000004,3,True
+U268885,Control,LATAM,Premium,804.0,13,0,87.1,10,True
+U560660,Treatment,North America,Free,528.0,13,0,363.3,6,True
+U929971,Control,North America,Premium,368.0,11,0,226.7,9,True
+U618250,Control,Europe,Free,1112.0,13,0,68.8,9,True
+U508379,Control,Europe,Premium,213.0,7,0,29.2,4,True
+U239890,Treatment,North America,Premium,539.0,12,0,220.0,8,True
+U154162,Treatment,North America,Free,469.0,8,0,38.6,7,True
+U155260,Treatment,Europe,Premium,200.0,13,0,817.9,9,True
+U791084,Control,North America,Premium,629.0,11,0,102.5,5,True
+U280048,Control,Europe,Free,,9,0,336.2,7,True
+U268520,Treatment,LATAM,Premium,305.0,11,0,96.0,7,True
+U714549,Control,Europe,Premium,1578.0,8,0,244.8,6,True
+U209049,Treatment,North America,Free,1117.0,9,0,58.8,6,True
+U847048,Treatment,North America,Premium,691.0,13,0,248.9,9,True
+U803666,Control,APAC,Premium,1235.0,9,1,370.40000000000003,7,False
+U871973,Treatment,Europe,Free,1434.0,10,0,273.1,7,True
+U633516,Treatment,North America,Free,,11,0,194.1,8,True
+U834373,Control,North America,Premium,385.0,10,0,62.3,6,True
+U340551,Control,APAC,Premium,1234.0,11,0,156.5,8,True
+U364880,Control,APAC,Free,585.0,13,0,281.1,9,True
+U671032,Treatment,APAC,Free,784.0,13,0,139.7,12,True
+U313490,Control,LATAM,Free,402.0,8,0,103.0,5,True
+U642344,Control,Europe,Premium,667.0,11,0,153.6,8,True
+U699639,Treatment,Europe,Premium,1246.0,7,0,73.4,4,True
+U542123,Control,North America,Free,1899.0,7,0,130.7,5,True
+U217615,Control,LATAM,Premium,620.0,11,0,100.1,6,True
+U528953,Treatment,Europe,Premium,314.0,11,0,82.2,6,True
+U376948,Control,North America,Free,2083.0,10,0,177.2,8,True
+U205126,Control,APAC,Free,373.0,14,0,146.6,9,True
+U505917,Control,Europe,Premium,138.0,10,0,558.1,9,True
+U304707,Control,North America,Free,429.0,10,0,177.1,6,True
+U120461,Control,Europe,Free,63.0,7,0,83.2,7,True
+U933028,Treatment,APAC,Premium,1388.0,7,0,90.9,7,True
+U131550,Treatment,APAC,Premium,352.0,8,0,100.6,7,True
+U683550,Control,Europe,Free,246.0,7,0,308.2,5,True
+U718781,Treatment,MEA,Premium,732.0,12,0,56.9,6,True
+U906499,Treatment,APAC,Premium,1899.0,7,0,147.6,5,True
+U274601,Treatment,APAC,Free,938.0,9,0,163.5,9,True
+U748082,Treatment,APAC,Free,209.0,11,0,68.8,7,True
+U588855,Treatment,Europe,Premium,2558.0,10,0,32.4,5,True
+U758592,Treatment,APAC,Premium,862.0,9,0,44.2,5,True
+U844397,Control,Europe,Free,1295.0,10,0,89.6,8,True
+U865627,Treatment,LATAM,Premium,167.0,13,0,77.4,9,True
+U358402,Control,North America,Premium,2285.0,8,0,240.2,8,True
+U562866,Control,LATAM,Premium,500.0,11,1,172.8,7,False
+U798703,Treatment,MEA,Premium,153.0,13,0,130.4,9,True
+U342871,Control,Europe,Free,797.0,10,0,157.6,8,True
+U759605,Control,MEA,Free,1295.0,10,0,265.90000000000003,9,True
+U684901,Control,Europe,Free,1039.0,11,0,217.1,8,True
+U568297,Control,North America,Premium,1026.0,11,0,211.60000000000002,7,True
+U685796,Treatment,North America,Premium,976.0,11,0,80.5,8,True
+U218584,Treatment,APAC,Premium,746.0,9,0,263.9,8,True
+U659915,Control,Europe,Free,166.0,10,1,66.0,5,False
+U504076,Control,Europe,Premium,578.0,9,1,83.10000000000001,4,False
+U728198,Control,LATAM,Free,518.0,4,0,24.3,4,True
+U187167,Control,Europe,Free,1630.0,8,0,16.9,3,True
+U525776,Treatment,Europe,Free,1389.0,10,0,41.6,5,True
+U429530,Treatment,APAC,Premium,466.0,11,0,43.9,7,True
+U691132,Control,LATAM,Free,1159.0,13,0,320.09999999999997,11,True
+U119844,Control,APAC,Premium,643.0,12,0,72.3,8,True
+U484646,Treatment,Europe,Premium,139.0,6,0,32.5,3,True
+U819933,Treatment,MEA,Premium,56.0,12,0,109.7,10,True
+U305773,Control,North America,Free,1067.0,13,0,123.80000000000001,9,True
+U756262,Control,North America,Premium,275.0,8,0,145.8,5,True
+U905847,Control,North America,Premium,274.0,5,0,64.6,3,True
+U445976,Treatment,Europe,Free,381.0,10,0,169.7,6,True
+U249802,Control,LATAM,Premium,1083.0,10,0,205.4,6,True
+U190243,Control,LATAM,Premium,1402.0,10,0,227.5,6,True
+U562445,Treatment,Europe,Free,1382.0,11,0,55.7,7,True
+U324831,Treatment,North America,Free,122.0,9,0,84.2,7,True
+U596810,Control,LATAM,Free,368.0,9,0,159.3,5,True
+U552840,Control,MEA,Free,319.0,12,0,121.1,10,True
+U473217,Control,North America,Premium,1082.0,9,1,129.6,6,False
+U305087,Treatment,North America,Free,373.0,10,0,211.1,8,True
+U648639,Control,North America,Free,608.0,7,0,335.90000000000003,5,True
+U922921,Treatment,Europe,Free,1150.0,12,0,420.8,9,True
+U277955,Treatment,North America,Free,700.0,5,0,111.4,4,True
+U936978,Treatment,Europe,Free,859.0,10,0,68.6,6,True
+U433405,Treatment,LATAM,Premium,591.0,6,1,127.70000000000002,4,False
+U224181,Control,Europe,Free,1306.0,9,0,45.1,7,True
+U723696,Control,Europe,Free,1394.0,13,0,79.6,9,True
+U399621,Treatment,North America,Premium,975.0,13,0,609.7,12,True
+U487379,Control,APAC,Premium,1398.0,12,0,279.7,10,True
+U797695,Control,Europe,Free,3101.0,9,0,105.1,5,True
+U656886,Control,Europe,Free,1137.0,10,1,230.8,8,False
+U360144,Control,North America,Free,659.0,10,0,55.7,6,True
+U650040,Control,LATAM,Free,873.0,7,1,17.2,4,False
+U548018,Treatment,APAC,Free,1493.0,13,0,260.1,8,True
+U364948,Treatment,North America,Premium,495.0,5,0,23.3,2,True
+U715969,Treatment,North America,Premium,464.0,13,0,184.3,10,True
+U672183,Treatment,North America,Free,863.0,9,0,127.8,7,True
+U702273,Control,LATAM,Premium,650.0,10,0,107.9,6,True
+U465365,Treatment,MEA,Free,316.0,13,0,426.09999999999997,8,True
+U509653,Treatment,Europe,Free,770.0,12,0,147.0,9,True
+U508904,Control,Europe,Free,1699.0,10,1,104.0,8,False
+U453417,Treatment,APAC,Free,953.0,5,0,32.1,1,True
+U822077,Control,LATAM,Premium,262.0,11,0,191.5,7,True
+U813467,Control,North America,Free,1060.0,12,0,52.300000000000004,8,True
+U196678,Control,North America,Premium,554.0,9,0,272.7,7,True
+U564753,Control,Europe,Free,2467.0,7,0,25.6,5,True
+U181868,Control,APAC,Premium,1003.0,7,0,65.1,4,True
+U281691,Treatment,LATAM,Premium,426.0,8,0,43.6,6,True
+U428612,Treatment,LATAM,Free,1115.0,13,0,105.9,9,True
+U164504,Control,APAC,Free,810.0,11,0,356.8,10,True
+U195809,Treatment,North America,Premium,1593.0,10,0,84.7,7,True
+U344259,Control,Europe,Free,462.0,11,0,160.9,7,True
+U138026,Treatment,North America,Free,1001.0,14,0,399.0,10,True
+U901746,Control,APAC,Premium,167.0,7,0,97.80000000000001,4,True
+U576198,Control,Europe,Free,746.0,10,1,117.9,7,False
+U258005,Treatment,North America,Free,256.0,14,0,348.3,8,True
+U309356,Treatment,North America,Free,791.0,13,0,217.6,6,True
+U963949,Treatment,LATAM,Free,920.0,11,0,54.2,8,True
+U577182,Treatment,LATAM,Free,975.0,10,0,76.3,5,True
+U877919,Treatment,LATAM,Free,461.0,14,0,288.7,10,True
+U608845,Control,North America,Free,763.0,13,0,124.8,8,True
+U381562,Control,APAC,Free,1465.0,10,0,69.0,5,True
+U133209,Control,APAC,Free,2034.0,4,1,32.4,1,False
+U776312,Control,LATAM,Premium,782.0,14,0,123.6,13,True
+U225623,Control,LATAM,Premium,1491.0,8,0,285.59999999999997,7,True
+U725544,Control,APAC,Free,340.0,9,0,222.10000000000002,9,True
+U445661,Control,MEA,Free,520.0,4,0,15.5,2,True
+U489480,Treatment,Europe,Premium,844.0,10,0,84.5,7,True
+U532759,Control,Europe,Free,653.0,8,0,46.6,7,True
+U290658,Treatment,Europe,Free,603.0,9,0,113.0,7,True
+U306576,Treatment,APAC,Premium,1390.0,6,0,116.1,6,True
+U405905,Control,LATAM,Free,294.0,14,0,82.8,8,True
+U338540,Control,North America,Premium,321.0,14,0,136.4,12,True
+U382381,Treatment,North America,Premium,220.0,14,0,274.1,9,True
+U668966,Treatment,APAC,Premium,862.0,11,0,292.6,7,True
+U869919,Control,APAC,Free,553.0,5,0,36.0,3,True
+U511699,Control,MEA,Free,1301.0,10,0,91.80000000000001,5,True
+U437884,Treatment,Europe,Free,811.0,12,0,88.7,10,True
+U939733,Treatment,APAC,Premium,453.0,8,0,58.2,5,True
+U728351,Control,APAC,Premium,399.0,10,0,439.7,5,True
+U764217,Control,Europe,Premium,57.0,8,0,305.8,6,True
+U426442,Treatment,North America,Free,624.0,12,1,154.1,10,False
+U104875,Control,MEA,Premium,259.0,5,0,82.19999999999999,4,True
+U177093,Treatment,North America,Free,1412.0,12,0,12.4,7,True
+U996172,Control,Europe,Premium,533.0,9,0,164.7,5,True
+U471751,Treatment,LATAM,Free,185.0,12,0,347.1,7,True
+U434786,Control,LATAM,Free,1600.0,12,0,63.2,5,True
+U936799,Control,North America,Free,631.0,4,0,22.0,2,True
+U145044,Treatment,LATAM,Premium,1056.0,11,0,41.0,5,True
+U635340,Control,North America,Free,458.0,8,0,203.2,6,True
+U923925,Treatment,APAC,Free,1636.0,10,0,170.1,8,True
+U703313,Control,North America,Free,356.0,7,0,189.9,6,True
+U101107,Treatment,LATAM,Free,553.0,11,0,150.9,6,True
+U648875,Treatment,APAC,Premium,130.0,13,0,530.2,10,True
+U477660,Treatment,North America,Free,1610.0,13,0,302.4,10,True
+U586011,Control,North America,Free,413.0,11,0,82.7,7,True
+U990564,Treatment,APAC,Premium,877.0,4,0,6.5,1,True
+U875224,Treatment,North America,Free,965.0,9,0,66.2,7,True
+U565334,Treatment,North America,Free,1441.0,9,0,88.1,4,True
+U191535,Control,Europe,Free,831.0,11,0,244.8,7,True
+U634709,Control,MEA,Free,659.0,6,0,340.9,6,True
+U199491,Control,Europe,Free,1344.0,5,0,95.5,4,True
+U579867,Treatment,Europe,Free,954.0,9,0,87.2,6,True
+U181595,Treatment,MEA,Free,586.0,9,0,42.5,7,True
+U669615,Control,Europe,Premium,1657.0,6,0,69.8,3,True
+U960721,Treatment,Europe,Premium,1006.0,8,0,33.9,4,True
+U481199,Treatment,Europe,Premium,239.0,14,0,1384.2,8,True
+U129069,Control,Europe,Free,1854.0,11,0,64.3,8,True
+U502565,Control,Europe,Free,449.0,13,0,832.7,8,True
+U833705,Treatment,LATAM,Premium,1436.0,9,0,324.0,9,True
+U355747,Treatment,North America,Premium,188.0,4,0,36.6,3,True
+U147912,Control,LATAM,Free,1338.0,6,0,64.8,4,True
+U575216,Treatment,North America,Free,253.0,9,0,168.1,4,True
+U433705,Treatment,Europe,Free,815.0,6,0,90.5,6,True
+U520300,Treatment,North America,Free,987.0,8,0,121.9,3,True
+U780569,Treatment,Europe,Free,596.0,13,0,313.1,8,True
+U742027,Treatment,LATAM,Free,718.0,6,0,150.0,5,True
+U601683,Treatment,Europe,Premium,304.0,6,0,76.2,6,True
+U241495,Control,North America,Premium,1247.0,9,0,39.0,8,True
+U355545,Treatment,North America,Premium,846.0,10,0,104.3,7,True
+U625372,Control,APAC,Free,354.0,4,0,0.0,0,True
+U576359,Treatment,North America,Premium,,11,0,17.4,5,True
+U670051,Control,APAC,Premium,888.0,10,0,185.9,8,True
+U122310,Treatment,Europe,Free,743.0,13,0,109.6,9,True
+U272594,Control,North America,Premium,58.0,10,0,44.6,6,True
+U529295,Control,LATAM,Premium,532.0,8,0,99.8,7,True
+U582332,Control,Europe,Premium,1234.0,12,0,213.8,8,True
+U602662,Treatment,North America,Free,1025.0,13,0,1279.4,11,True
+U350645,Treatment,MEA,Premium,1004.0,11,0,164.1,8,True
+U474315,Control,North America,Free,842.0,11,0,237.6,6,True
+U845854,Treatment,Europe,Free,1330.0,9,0,100.6,7,True
+U199287,Treatment,Europe,Free,446.0,10,0,21.6,6,True
+U744901,Control,Europe,Free,373.0,11,0,656.4,10,True
+U922552,Treatment,APAC,Free,2157.0,13,0,119.1,10,True
+U210161,Control,North America,Free,410.0,11,0,32.4,6,True
+U937360,Control,MEA,Premium,231.0,11,0,40.800000000000004,7,True
+U326894,Treatment,LATAM,Free,587.0,11,0,87.9,6,True
+U811451,Control,MEA,Premium,763.0,7,0,337.3,5,True
+U434307,Treatment,APAC,Free,,9,0,172.5,6,True
+U481691,Treatment,MEA,Premium,533.0,10,0,518.8000000000001,8,True
+U835629,Treatment,LATAM,Premium,529.0,13,0,651.0,7,True
+U710253,Treatment,Europe,Premium,713.0,12,0,50.1,9,True
+U274860,Treatment,Europe,Premium,464.0,11,0,93.2,10,True
+U255452,Treatment,LATAM,Premium,190.0,3,0,1.3,1,True
+U718965,Control,Europe,Free,249.0,10,0,156.5,9,True
+U225458,Control,LATAM,Free,1577.0,10,0,75.3,9,True
+U393970,Treatment,North America,Free,1151.0,11,0,187.7,9,True
+U188962,Control,APAC,Free,695.0,6,0,48.5,4,True
+U972333,Control,North America,Free,1022.0,11,1,155.5,8,False
+U713914,Control,MEA,Free,1175.0,11,0,43.6,9,True
+U381049,Treatment,North America,Premium,427.0,6,0,120.9,4,True
+U146044,Control,North America,Premium,301.0,9,1,88.5,4,False
+U609491,Control,APAC,Premium,1472.0,7,0,203.4,7,True
+U978413,Control,APAC,Premium,78.0,7,0,45.4,4,True
+U916917,Control,LATAM,Free,1033.0,9,0,72.8,7,True
+U519805,Treatment,MEA,Free,807.0,6,0,7.6,3,True
+U527879,Control,North America,Premium,1377.0,13,0,427.2,10,True
+U174231,Treatment,APAC,Premium,1059.0,7,0,33.2,3,True
+U318831,Treatment,Europe,Free,1018.0,11,0,40.2,6,True
+U967160,Control,Europe,Free,328.0,9,0,26.1,5,True
+U349697,Treatment,Europe,Free,1205.0,11,0,81.2,10,True
+U500285,Treatment,North America,Free,948.0,6,0,17.4,4,True
+U961720,Treatment,Europe,Free,366.0,9,0,80.3,5,True
+U644029,Control,LATAM,Free,812.0,12,0,88.1,8,True
+U627328,Control,North America,Premium,271.0,9,0,110.9,7,True
+U902029,Treatment,MEA,Premium,625.0,10,0,112.3,8,True
+U451638,Treatment,Europe,Free,2725.0,11,0,446.5,5,True
+U194020,Treatment,North America,Premium,313.0,12,1,38.1,8,False
+U434941,Treatment,LATAM,Premium,188.0,11,1,152.8,7,False
+U670411,Control,North America,Free,252.0,11,0,140.4,8,True
+U621507,Treatment,North America,Premium,619.0,9,0,110.7,7,True
+U935991,Control,LATAM,Free,1112.0,9,0,112.8,7,True
+U212962,Treatment,North America,Premium,728.0,10,1,97.5,5,False
+U199404,Control,North America,Free,215.0,14,0,219.6,9,True
+U977937,Control,LATAM,Premium,1103.0,11,0,139.6,7,True
+U605073,Treatment,North America,Premium,114.0,5,0,30.099999999999998,3,True
+U107676,Treatment,APAC,Free,238.0,10,0,54.7,6,True
+U137338,Treatment,APAC,Free,449.0,11,0,217.5,7,True
+U220709,Control,North America,Free,1438.0,7,0,216.5,5,True
+U477478,Control,Europe,Premium,750.0,11,0,177.4,7,True
+U868691,Treatment,North America,Premium,771.0,8,0,690.8,6,True
+U836218,Control,LATAM,Free,219.0,14,0,32.5,9,True
+U786301,Control,North America,Premium,486.0,9,0,274.0,7,True
+U194578,Treatment,MEA,Free,1302.0,6,1,344.1,4,False
+U994692,Control,North America,Free,906.0,12,0,99.5,6,True
+U109160,Treatment,LATAM,Free,1130.0,12,0,966.3,9,True
+U229147,Control,North America,Free,692.0,10,0,152.4,8,True
+U315312,Treatment,North America,Free,1312.0,4,0,7.699999999999999,2,True
+U697599,Treatment,Europe,Free,217.0,10,0,287.2,7,True
+U392286,Treatment,Europe,Free,608.0,12,0,118.1,10,True
+U578201,Treatment,MEA,Premium,1002.0,12,0,694.0,8,True
+U540713,Control,North America,Free,155.0,9,0,164.5,8,True
+U807906,Treatment,North America,Premium,39.0,8,0,48.7,5,True
+U888193,Treatment,Europe,Premium,2158.0,8,0,495.3,7,True
+U145399,Treatment,Europe,Premium,757.0,9,0,168.8,5,True
+U757866,Treatment,APAC,Free,139.0,8,0,61.5,6,True
+U363398,Treatment,APAC,Premium,743.0,9,0,143.0,7,True
+U175545,Treatment,APAC,Free,242.0,9,0,95.0,7,True
+U253808,Treatment,North America,Free,328.0,6,0,52.4,5,True
+U143744,Control,Europe,Free,1470.0,12,0,268.8,9,True
+U255410,Control,LATAM,Free,458.0,10,0,88.19999999999999,7,True
+U236651,Treatment,Europe,Premium,455.0,10,0,71.1,8,True
+U471171,Control,LATAM,Premium,235.0,8,0,22.7,4,True
+U949459,Treatment,North America,Premium,539.0,14,0,166.4,9,True
+U465104,Treatment,Europe,Free,793.0,13,0,33.8,8,True
+U792215,Control,APAC,Premium,458.0,12,0,74.0,7,True
+U396211,Treatment,North America,Premium,2524.0,11,0,69.1,8,True
+U993668,Treatment,MEA,Free,291.0,9,0,35.6,7,True
+U599515,Treatment,Europe,Free,289.0,9,0,278.0,6,True
+U152306,Control,North America,Premium,522.0,9,0,89.4,7,True
+U207471,Treatment,North America,Free,2333.0,13,0,216.70000000000002,10,True
+U617495,Control,North America,Free,1143.0,11,0,91.9,9,True
+U708126,Treatment,Europe,Premium,446.0,5,0,57.9,4,True
+U997207,Control,North America,Free,446.0,10,0,145.8,7,True
+U684626,Treatment,LATAM,Free,281.0,11,0,112.8,7,True
+U312323,Treatment,APAC,Free,510.0,11,0,112.3,5,True
+U761504,Treatment,Europe,Premium,595.0,1,1,0.0,0,False
+U883608,Control,North America,Premium,1107.0,8,0,75.1,6,True
+U316849,Treatment,Europe,Premium,952.0,13,1,89.6,10,False
+U378484,Treatment,APAC,Premium,497.0,8,0,34.5,4,True
+U891280,Control,Europe,Premium,1794.0,10,0,149.4,9,True
+U118981,Treatment,North America,Premium,397.0,8,0,63.1,6,True
+U235186,Treatment,Europe,Free,185.0,8,0,40.8,3,True
+U846982,Treatment,Europe,Free,820.0,14,0,118.4,8,True
+U792780,Treatment,Europe,Premium,1399.0,5,0,201.6,4,True
+U485280,Treatment,North America,Premium,672.0,14,0,186.8,13,True
+U220534,Treatment,MEA,Free,226.0,10,0,77.8,6,True
+U399979,Treatment,North America,Premium,773.0,13,0,75.3,9,True
+U376640,Control,North America,Premium,844.0,9,0,183.9,7,True
+U151330,Treatment,North America,Free,908.0,7,0,148.2,5,True
+U407743,Treatment,Europe,Free,784.0,13,0,399.2,11,True
+U912429,Treatment,Europe,Free,1523.0,9,0,231.9,7,True
+U320225,Treatment,North America,Free,275.0,10,0,50.2,7,True
+U649534,Control,Europe,Free,19.0,9,0,99.0,6,True
+U993036,Control,LATAM,Free,114.0,11,0,149.2,5,True
+U791447,Treatment,North America,Free,223.0,13,0,410.9,11,True
+U803282,Control,APAC,Free,1240.0,9,0,33.2,9,True
+U755306,Control,Europe,Premium,539.0,11,0,174.7,8,True
+U672938,Control,North America,Premium,1888.0,13,0,133.9,6,True
+U352444,Treatment,MEA,Free,257.0,5,0,66.5,5,True
+U115873,Control,APAC,Free,1863.0,10,0,183.9,7,True
+U244097,Control,Europe,Free,331.0,9,0,50.0,6,True
+U283700,Control,APAC,Free,594.0,14,0,459.7,13,True
+U869216,Control,Europe,Free,140.0,11,0,229.0,9,True
+U225949,Control,Europe,Free,1703.0,2,0,11.4,1,True
+U426328,Treatment,APAC,Free,657.0,9,0,184.1,8,True
+U407933,Treatment,APAC,Premium,2597.0,9,1,216.0,6,False
+U103932,Control,North America,Free,1442.0,13,0,130.10000000000002,8,True
+U690583,Treatment,LATAM,Premium,,10,0,124.1,7,True
+U432840,Control,Europe,Free,379.0,6,0,85.0,5,True
+U840155,Control,North America,Free,1277.0,13,1,623.6,9,False
+U821947,Treatment,MEA,Premium,709.0,14,0,156.29999999999998,7,True
+U597261,Treatment,Europe,Free,362.0,7,0,143.1,5,True
+U489001,Treatment,Europe,Premium,748.0,12,0,109.4,7,True
+U708405,Control,Europe,Premium,94.0,11,0,173.8,6,True
+U702588,Control,Europe,Premium,920.0,9,0,85.3,5,True
+U819410,Control,North America,Free,1047.0,9,0,604.5999999999999,5,True
+U178738,Control,MEA,Free,249.0,13,0,42.8,8,True
+U309878,Treatment,LATAM,Free,1551.0,9,0,407.70000000000005,7,True
+U585894,Control,LATAM,Free,1338.0,11,0,67.5,8,True
+U407813,Treatment,Europe,Free,862.0,12,0,92.3,10,True
+U501112,Treatment,North America,Premium,311.0,12,0,168.1,8,True
+U747334,Treatment,North America,Premium,1091.0,10,0,74.4,7,True
+U895993,Control,Europe,Free,516.0,11,0,184.7,9,True
+U984520,Treatment,North America,Free,798.0,6,0,43.0,4,True
+U206932,Control,LATAM,Premium,1163.0,11,0,95.3,9,True
+U582680,Treatment,APAC,Premium,188.0,10,0,812.2,8,True
+U590663,Control,Europe,Free,134.0,6,0,158.5,4,True
+U743587,Treatment,Europe,Free,476.0,5,0,143.7,5,True
+U794240,Treatment,LATAM,Premium,2317.0,11,1,163.4,6,False
+U312494,Treatment,North America,Premium,2666.0,11,0,146.7,5,True
+U106604,Treatment,MEA,Premium,906.0,12,0,338.2,9,True
+U503319,Treatment,Europe,Free,1363.0,10,0,80.3,8,True
+U793394,Treatment,North America,Free,678.0,11,0,83.1,8,True
+U560439,Control,North America,Free,748.0,8,0,60.3,5,True
+U502952,Treatment,MEA,Free,594.0,9,0,59.5,8,True
+U607159,Treatment,North America,Premium,1475.0,11,0,165.6,7,True
+U641285,Treatment,LATAM,Free,1902.0,7,1,32.7,3,False
+U692725,Control,North America,Premium,735.0,9,0,115.80000000000001,6,True
+U697722,Treatment,North America,Premium,746.0,2,1,47.3,2,False
+U969552,Control,APAC,Premium,617.0,10,0,239.3,6,True
+U438958,Treatment,North America,Premium,1933.0,14,0,124.69999999999999,9,True
+U227907,Control,North America,Premium,1250.0,8,0,50.8,5,True
+U390001,Control,Europe,Free,304.0,12,0,84.2,9,True
+U806033,Control,APAC,Free,2271.0,12,0,130.9,10,True
+U239363,Control,Europe,Free,55.0,11,0,41.8,7,True
+U319073,Control,North America,Premium,1808.0,11,0,163.10000000000002,9,True
+U760778,Treatment,MEA,Premium,1397.0,3,0,0.0,0,True
+U464595,Control,LATAM,Free,,6,0,92.0,5,True
+U740847,Treatment,APAC,Free,724.0,12,0,51.1,6,True
+U938514,Control,APAC,Free,641.0,7,0,94.3,5,True
+U759685,Treatment,LATAM,Free,317.0,7,1,116.6,3,False
+U233010,Treatment,Europe,Premium,2156.0,6,0,66.3,5,True
+U306096,Control,Europe,Free,708.0,10,0,264.2,8,True
+U629552,Treatment,LATAM,Premium,312.0,11,0,140.3,7,True
+U685273,Treatment,LATAM,Premium,2071.0,12,0,197.3,7,True
+U818698,Treatment,MEA,Free,978.0,13,0,154.9,10,True
+U805415,Control,Europe,Free,1020.0,8,0,124.5,6,True
+U307144,Control,North America,Premium,2378.0,10,0,99.5,7,True
+U606401,Treatment,Europe,Premium,1119.0,10,0,84.5,4,True
+U132468,Control,LATAM,Free,429.0,11,0,90.1,8,True
+U728399,Treatment,Europe,Free,1118.0,4,0,22.7,3,True
+U762739,Control,APAC,Premium,343.0,10,0,103.2,6,True
+U701930,Treatment,Europe,Premium,498.0,13,0,184.3,11,True
+U910214,Control,North America,Premium,885.0,7,0,142.0,5,True
+U346881,Control,Europe,Premium,1349.0,10,0,93.3,5,True
+U803852,Treatment,LATAM,Premium,450.0,5,0,57.7,4,True
+U665675,Treatment,APAC,Free,627.0,14,0,278.9,9,True
+U349717,Treatment,Europe,Premium,622.0,13,0,129.3,8,True
+U737134,Treatment,Europe,Free,1508.0,10,0,95.2,6,True
+U572257,Control,Europe,Premium,723.0,13,0,248.6,10,True
+U384244,Control,Europe,Premium,2252.0,7,0,157.1,5,True
+U972120,Control,North America,Premium,498.0,10,0,66.7,6,True
+U476140,Treatment,APAC,Free,466.0,12,0,152.6,8,True
+U544558,Control,APAC,Premium,1787.0,6,0,35.1,5,True
+U550593,Treatment,Europe,Premium,1056.0,9,1,226.9,8,False
+U755082,Control,Europe,Premium,3117.0,11,0,65.6,6,True
+U969871,Control,North America,Premium,1743.0,8,0,79.9,4,True
+U276880,Control,Europe,Free,240.0,12,0,58.3,7,True
+U223853,Control,Europe,Free,711.0,10,0,59.8,6,True
+U475798,Control,LATAM,Premium,884.0,10,0,53.1,8,True
+U890863,Treatment,North America,Premium,840.0,7,0,33.4,7,True
+U527258,Control,LATAM,Premium,635.0,14,0,354.8,12,True
+U830683,Treatment,North America,Premium,828.0,10,0,27.0,6,True
+U734604,Treatment,LATAM,Free,860.0,14,0,258.5,9,True
+U811520,Treatment,LATAM,Free,456.0,10,0,306.8,7,True
+U862503,Treatment,North America,Premium,1468.0,8,0,182.4,5,True
+U715547,Control,Europe,Free,2087.0,4,1,233.4,4,False
+U875181,Control,APAC,Premium,1184.0,7,0,107.4,6,True
+U747463,Control,LATAM,Premium,957.0,5,0,160.3,4,True
+U824649,Treatment,North America,Premium,677.0,8,0,117.0,8,True
+U379262,Treatment,Europe,Free,879.0,7,0,32.400000000000006,5,True
+U842201,Control,Europe,Premium,943.0,11,0,107.3,7,True
+U731673,Control,LATAM,Free,318.0,8,0,210.4,5,True
+U603518,Treatment,LATAM,Free,,12,0,168.6,9,True
+U213248,Treatment,North America,Free,525.0,12,0,195.2,9,True
+U751103,Treatment,LATAM,Free,1849.0,10,0,151.70000000000002,7,True
+U962185,Treatment,LATAM,Premium,809.0,9,1,171.79999999999998,8,False
+U225371,Treatment,APAC,Premium,1436.0,12,0,137.5,9,True
+U579865,Treatment,North America,Free,1172.0,12,0,854.0,12,True
+U269969,Control,Europe,Premium,243.0,10,0,57.1,7,True
+U279329,Control,Europe,Free,1742.0,10,0,227.6,7,True
+U988008,Treatment,North America,Premium,395.0,13,0,399.6,9,True
+U613004,Treatment,Europe,Premium,497.0,7,0,74.2,5,True
+U453303,Control,North America,Premium,533.0,6,0,31.8,5,True
+U981654,Treatment,North America,Free,166.0,4,0,79.6,2,True
+U965236,Control,LATAM,Free,836.0,14,0,279.2,13,True
+U961031,Treatment,North America,Free,1496.0,10,1,231.5,10,False
+U386105,Control,LATAM,Premium,1820.0,11,1,34.5,8,False
+U759080,Treatment,North America,Premium,635.0,8,0,64.7,4,True
+U733500,Treatment,Europe,Free,719.0,11,0,166.9,5,True
+U361052,Control,Europe,Free,1227.0,12,0,111.2,8,True
+U169727,Control,APAC,Premium,648.0,13,0,332.2,10,True
+U858846,Treatment,APAC,Free,1586.0,12,0,123.6,7,True
+U621362,Control,Europe,Premium,693.0,11,0,45.7,6,True
+U581177,Control,LATAM,Premium,351.0,6,0,29.5,4,True
+U341153,Treatment,North America,Free,851.0,12,1,120.4,8,False
+U327598,Control,Europe,Free,199.0,4,0,137.2,3,True
+U272093,Control,North America,Free,843.0,7,0,108.30000000000001,4,True
+U211264,Control,Europe,Free,959.0,6,0,19.200000000000003,2,True
+U343111,Treatment,North America,Premium,396.0,8,0,259.09999999999997,6,True
+U506980,Control,APAC,Premium,933.0,10,0,89.2,6,True
+U378133,Control,Europe,Free,591.0,9,0,153.79999999999998,5,True
+U539869,Control,Europe,Free,383.0,13,0,418.9,10,True
+U149719,Control,Europe,Free,173.0,8,0,29.7,5,True
+U875659,Control,North America,Free,221.0,5,0,25.3,3,True
+U528580,Control,North America,Premium,1972.0,6,0,34.9,2,True
+U963662,Control,APAC,Premium,572.0,10,0,148.3,6,True
+U512075,Control,APAC,Premium,943.0,7,0,75.9,4,True
+U596437,Treatment,North America,Free,631.0,3,0,8.6,1,True
+U250562,Control,LATAM,Premium,2004.0,9,0,112.2,5,True
+U489649,Control,Europe,Free,384.0,13,0,414.6,11,True
+U515291,Treatment,North America,Premium,764.0,9,1,159.60000000000002,7,False
+U651847,Treatment,Europe,Premium,495.0,11,0,115.3,9,True
+U762088,Treatment,North America,Premium,1426.0,6,0,86.9,4,True
+U551957,Control,North America,Free,936.0,9,0,527.2,8,True
+U613982,Control,LATAM,Free,744.0,11,0,92.3,8,True
+U504007,Control,North America,Premium,250.0,13,0,258.3,11,True
+U957622,Control,APAC,Free,2588.0,11,0,46.5,9,True
+U483764,Control,LATAM,Premium,645.0,9,0,61.400000000000006,7,True
+U523047,Treatment,APAC,Free,332.0,12,0,55.6,7,True
+U616243,Control,LATAM,Premium,174.0,6,0,56.4,4,True
+U160927,Treatment,APAC,Free,214.0,10,0,98.1,7,True
+U536669,Control,Europe,Premium,739.0,8,1,291.2,7,False
+U353365,Control,Europe,Free,1441.0,11,0,89.7,4,True
+U551984,Treatment,Europe,Free,893.0,10,0,77.6,5,True
+U469698,Treatment,APAC,Free,184.0,9,0,67.8,5,True
+U905504,Control,North America,Free,738.0,11,0,316.4,8,True
+U268320,Treatment,Europe,Premium,1733.0,10,0,90.6,10,True
+U766852,Control,APAC,Premium,557.0,8,0,113.10000000000001,7,True
+U388184,Control,Europe,Premium,895.0,5,0,10.6,2,True
+U728648,Treatment,APAC,Premium,576.0,13,0,58.800000000000004,9,True
+U522510,Control,Europe,Premium,1036.0,12,0,137.39999999999998,9,True
+U286966,Control,North America,Free,379.0,10,1,237.2,10,False
+U131124,Control,Europe,Premium,13.0,12,0,127.6,9,True
+U180058,Control,Europe,Free,,13,0,95.3,11,True
+U950478,Control,North America,Premium,504.0,7,0,171.0,5,True
+U846611,Control,North America,Free,684.0,9,0,125.80000000000001,7,True
+U969305,Treatment,North America,Premium,520.0,14,0,118.3,10,True
+U553586,Treatment,APAC,Free,512.0,9,0,349.0,6,True
+U669269,Control,APAC,Free,1449.0,12,0,142.5,8,True
+U296762,Control,Europe,Free,304.0,12,0,157.20000000000002,9,True
+U421187,Treatment,North America,Free,741.0,14,0,169.9,11,True
+U627269,Control,Europe,Free,196.0,2,0,18.3,2,True
+U843369,Treatment,APAC,Free,1185.0,13,0,301.1,11,True
+U467106,Treatment,LATAM,Free,877.0,9,0,422.2,7,True
+U759202,Control,North America,Premium,2556.0,5,0,58.599999999999994,4,True
+U539813,Control,North America,Free,293.0,6,0,161.39999999999998,4,True
+U384692,Control,APAC,Premium,2067.0,11,0,139.2,6,True
+U664138,Control,APAC,Free,329.0,10,0,268.40000000000003,7,True
+U635723,Control,North America,Premium,554.0,12,0,92.2,8,True
+U514010,Treatment,APAC,Free,229.0,8,0,120.1,5,True
+U366204,Control,North America,Free,2535.0,11,0,258.4,7,True
+U686492,Treatment,North America,Premium,972.0,7,0,215.8,6,True
+U941498,Treatment,APAC,Premium,980.0,13,1,695.1,11,False
+U371138,Control,Europe,Free,356.0,10,0,120.80000000000001,9,True
+U826855,Control,Europe,Free,63.0,7,0,58.3,5,True
+U850737,Control,APAC,Free,537.0,9,0,20.099999999999998,6,True
+U797644,Treatment,APAC,Free,460.0,13,1,165.4,9,False
+U710975,Control,North America,Free,122.0,4,1,59.8,3,False
+U658238,Treatment,LATAM,Premium,565.0,13,0,78.3,6,True
+U217837,Treatment,APAC,Free,742.0,10,0,235.6,7,True
+U384995,Treatment,Europe,Premium,1019.0,13,0,91.4,8,True
+U411761,Treatment,MEA,Free,75.0,8,0,54.3,5,True
+U656311,Treatment,LATAM,Free,242.0,11,0,144.4,10,True
+U910879,Treatment,North America,Free,367.0,11,0,234.0,7,True
+U996557,Treatment,North America,Free,1492.0,9,0,92.1,6,True
+U545404,Treatment,APAC,Free,1473.0,9,0,85.9,5,True
+U760613,Treatment,MEA,Premium,936.0,14,0,251.6,11,True
+U248590,Treatment,North America,Premium,557.0,13,0,510.2,11,True
+U800334,Control,North America,Free,1553.0,10,0,180.5,9,True
+U207928,Treatment,APAC,Free,856.0,11,0,163.2,7,True
+U264191,Treatment,North America,Premium,1496.0,8,0,20.400000000000002,4,True
+U788824,Treatment,North America,Free,966.0,10,0,54.1,6,True
+U300486,Control,APAC,Free,141.0,9,0,177.7,7,True
+U927371,Treatment,APAC,Premium,62.0,12,0,213.4,10,True
+U371147,Treatment,APAC,Free,514.0,12,0,74.8,7,True
+U969346,Treatment,LATAM,Free,1284.0,11,0,238.70000000000002,7,True
+U439022,Control,Europe,Free,455.0,10,0,95.5,8,True
+U820824,Treatment,APAC,Premium,1754.0,5,0,21.0,3,True
+U983573,Treatment,North America,Free,1206.0,10,0,104.39999999999999,6,True
+U793984,Treatment,North America,Premium,1653.0,9,0,117.3,3,True
+U510397,Treatment,APAC,Free,525.0,10,1,127.9,6,False
+U930624,Treatment,LATAM,Free,313.0,8,0,238.3,7,True
+U937670,Treatment,APAC,Free,273.0,8,0,55.1,7,True
+U830311,Control,North America,Premium,1031.0,12,0,112.5,9,True
+U724727,Treatment,MEA,Free,155.0,8,0,46.5,6,True
+U148935,Control,LATAM,Premium,166.0,12,0,152.4,11,True
+U139294,Treatment,LATAM,Free,433.0,12,0,245.6,8,True
+U403818,Treatment,APAC,Free,833.0,10,0,19.7,3,True
+U780036,Control,Europe,Free,372.0,5,0,70.5,5,True
+U612215,Control,LATAM,Free,1475.0,9,1,98.2,5,False
+U687152,Control,LATAM,Free,1669.0,6,0,27.900000000000002,4,True
+U429264,Treatment,APAC,Premium,32.0,11,1,258.0,7,False
+U916694,Treatment,APAC,Premium,979.0,11,0,47.3,5,True
+U981856,Control,LATAM,Premium,457.0,5,0,90.3,3,True
+U194488,Treatment,North America,Premium,1324.0,11,0,501.0,9,True
+U726154,Control,North America,Free,1003.0,8,1,53.199999999999996,4,False
+U910419,Treatment,MEA,Premium,805.0,4,0,30.0,2,True
+U628279,Control,MEA,Free,644.0,9,0,171.3,6,True
+U147611,Control,MEA,Premium,167.0,13,0,118.4,9,True
+U180750,Control,North America,Premium,2795.0,11,0,115.8,9,True
+U235935,Treatment,Europe,Free,240.0,10,1,81.0,6,False
+U320049,Control,APAC,Premium,2082.0,12,0,36.8,8,True
+U567212,Treatment,APAC,Premium,1140.0,13,0,81.4,9,True
+U578143,Control,North America,Free,476.0,7,0,36.4,7,True
+U264057,Control,LATAM,Premium,420.0,7,0,42.7,3,True
+U407371,Control,North America,Free,160.0,12,0,547.4,10,True
+U365172,Control,Europe,Free,730.0,9,0,354.1,9,True
+U457967,Treatment,North America,Free,153.0,8,1,85.6,7,False
+U637882,Control,North America,Premium,1531.0,11,0,253.9,7,True
+U994231,Treatment,North America,Free,864.0,12,0,170.1,9,True
+U917607,Control,APAC,Premium,694.0,9,0,78.6,7,True
+U116008,Control,LATAM,Free,762.0,5,1,15.2,4,False
+U973318,Control,MEA,Free,889.0,9,0,291.0,6,True
+U630722,Control,Europe,Premium,546.0,11,0,59.199999999999996,7,True
+U842834,Treatment,Europe,Free,605.0,10,0,128.1,6,True
+U683070,Treatment,Europe,Premium,2228.0,8,0,145.0,4,True
+U327958,Control,LATAM,Free,1431.0,8,0,17.3,3,True
+U522631,Treatment,Europe,Premium,1106.0,9,0,236.4,6,True
+U543033,Treatment,LATAM,Premium,476.0,13,1,356.5,6,False
+U189750,Treatment,APAC,Free,99.0,14,0,570.1,12,True
+U832881,Treatment,APAC,Free,1019.0,9,0,61.0,4,True
+U240424,Treatment,North America,Free,761.0,12,0,86.7,10,True
+U794529,Treatment,Europe,Premium,595.0,8,0,146.9,6,True
+U489576,Treatment,North America,Premium,670.0,11,0,92.8,9,True
+U441719,Control,North America,Free,253.0,14,0,326.5,8,True
+U232672,Treatment,LATAM,Free,326.0,9,0,119.1,4,True
+U499802,Control,Europe,Premium,1433.0,13,0,49.2,9,True
+U960090,Treatment,LATAM,Free,70.0,8,1,96.3,5,False
+U815378,Treatment,North America,Premium,1298.0,9,0,76.0,5,True
+U562183,Control,MEA,Premium,1806.0,8,0,62.7,4,True
+U992647,Treatment,MEA,Free,1004.0,7,0,112.7,6,True
+U142030,Treatment,Europe,Free,970.0,12,0,445.59999999999997,10,True
+U924580,Control,APAC,Free,324.0,14,0,270.8,12,True
+U748008,Treatment,North America,Free,368.0,11,0,62.5,7,True
+U278137,Treatment,LATAM,Premium,509.0,14,0,164.2,10,True
+U785672,Treatment,APAC,Premium,206.0,9,0,79.8,6,True
+U988322,Control,APAC,Premium,345.0,11,0,40.6,7,True
+U311207,Control,APAC,Free,759.0,11,0,147.4,8,True
+U166498,Treatment,Europe,Free,484.0,11,0,596.3,11,True
+U473082,Control,APAC,Premium,808.0,10,0,41.0,7,True
+U932360,Control,LATAM,Free,1429.0,13,1,127.39999999999999,8,False
+U636824,Control,North America,Free,804.0,11,1,68.8,9,False
+U225814,Control,North America,Free,977.0,12,0,143.0,8,True
+U266371,Treatment,APAC,Premium,150.0,11,0,82.8,8,True
+U860239,Treatment,LATAM,Premium,1412.0,5,0,19.299999999999997,3,True
+U841470,Treatment,Europe,Free,145.0,11,0,45.1,10,True
+U813781,Treatment,APAC,Premium,457.0,7,0,179.9,6,True
+U782752,Control,LATAM,Free,266.0,13,0,104.0,11,True
+U165050,Control,Europe,Free,100.0,10,0,148.1,8,True
+U108897,Control,Europe,Free,774.0,11,0,511.3,9,True
+U607651,Control,LATAM,Premium,1037.0,10,1,53.699999999999996,8,False
+U866796,Control,APAC,Free,1836.0,13,0,197.7,10,True
+U386062,Control,Europe,Free,856.0,10,0,251.5,8,True
+U503663,Control,Europe,Free,343.0,8,0,88.6,5,True
+U637545,Control,LATAM,Premium,475.0,9,0,29.700000000000003,4,True
+U884828,Treatment,LATAM,Premium,119.0,6,0,32.3,3,True
+U159737,Treatment,APAC,Free,516.0,6,0,57.3,3,True
+U784557,Treatment,North America,Premium,687.0,13,0,516.8,9,True
+U787859,Treatment,APAC,Free,1007.0,14,0,81.8,9,True
+U717565,Treatment,Europe,Free,1202.0,12,0,276.2,12,True
+U825766,Control,North America,Premium,984.0,13,0,316.1,11,True
+U634929,Treatment,LATAM,Premium,312.0,8,0,150.4,3,True
+U385414,Control,LATAM,Free,237.0,9,0,97.4,4,True
+U378533,Control,Europe,Premium,1143.0,7,0,92.4,6,True
+U432197,Control,APAC,Free,96.0,13,0,72.9,8,True
+U642348,Control,Europe,Premium,2428.0,9,0,32.1,2,True
+U925294,Control,North America,Premium,372.0,14,0,216.6,7,True
+U609100,Treatment,Europe,Premium,1545.0,3,0,67.1,3,True
+U706609,Treatment,Europe,Free,431.0,7,0,97.4,6,True
+U316223,Treatment,LATAM,Premium,1055.0,11,0,93.2,9,True
+U891429,Treatment,APAC,Premium,245.0,9,0,310.6,6,True
+U584708,Treatment,LATAM,Free,718.0,3,0,22.3,1,True
+U665484,Control,North America,Free,128.0,13,0,289.09999999999997,10,True
+U575736,Treatment,Europe,Premium,889.0,6,0,70.8,5,True
+U279283,Treatment,North America,Free,241.0,12,0,155.3,8,True
+U687048,Control,LATAM,Premium,278.0,12,0,89.10000000000001,6,True
+U371108,Control,North America,Free,495.0,8,0,75.2,8,True
+U415207,Treatment,Europe,Premium,580.0,14,0,465.8,9,True
+U348264,Treatment,APAC,Free,1008.0,10,0,52.2,5,True
+U891868,Control,LATAM,Premium,938.0,14,0,161.2,11,True
+U679163,Treatment,North America,Premium,775.0,6,0,28.299999999999997,3,True
+U630317,Control,Europe,Free,1295.0,13,0,128.2,9,True
+U191258,Control,LATAM,Premium,919.0,13,0,195.5,10,True
+U713433,Control,Europe,Premium,967.0,9,0,452.6,6,True
+U665083,Control,North America,Free,,9,0,74.30000000000001,8,True
+U234607,Treatment,APAC,Free,1364.0,11,0,275.5,9,True
+U833556,Control,Europe,Premium,1252.0,8,1,152.3,5,False
+U357071,Treatment,Europe,Premium,803.0,9,0,96.89999999999999,8,True
+U199816,Control,North America,Free,1221.0,14,0,794.6,11,True
+U674082,Treatment,Europe,Premium,677.0,10,0,135.5,8,True
+U801350,Treatment,Europe,Free,1898.0,13,0,313.5,8,True
+U194289,Treatment,North America,Free,749.0,13,0,176.6,8,True
+U138802,Treatment,Europe,Premium,660.0,14,0,235.79999999999998,12,True
+U893877,Treatment,Europe,Free,924.0,13,0,497.2,7,True
+U782391,Treatment,APAC,Free,2160.0,11,0,157.6,9,True
+U927114,Treatment,MEA,Free,443.0,10,0,110.0,8,True
+U472037,Treatment,North America,Free,881.0,9,0,105.19999999999999,6,True
+U819895,Control,North America,Free,470.0,8,0,138.5,6,True
+U561570,Control,APAC,Premium,659.0,14,0,288.0,9,True
+U366377,Control,MEA,Free,342.0,10,0,12.6,7,True
+U984776,Control,APAC,Premium,949.0,11,0,185.3,9,True
+U286725,Control,North America,Premium,704.0,7,0,125.7,5,True
+U133571,Control,North America,Free,1203.0,12,0,128.1,9,True
+U683697,Treatment,North America,Free,1435.0,7,0,247.2,5,True
+U671116,Control,APAC,Premium,1583.0,11,0,106.0,8,True
+U785189,Treatment,Europe,Free,486.0,11,0,609.3000000000001,10,True
+U525019,Control,Europe,Free,926.0,11,0,98.6,7,True
+U619235,Treatment,Europe,Premium,1651.0,9,0,600.9,8,True
+U904552,Control,North America,Premium,340.0,12,0,313.0,10,True
+U813907,Control,LATAM,Premium,761.0,5,1,74.5,3,False
+U215185,Control,North America,Free,360.0,8,0,79.1,2,True
+U418025,Treatment,LATAM,Free,2141.0,12,0,234.3,9,True
+U566331,Control,LATAM,Free,1638.0,11,0,235.8,9,True
+U107298,Treatment,LATAM,Premium,1040.0,10,0,37.8,4,True
+U774991,Control,Europe,Free,1028.0,10,0,343.5,8,True
+U577778,Treatment,APAC,Free,390.0,7,0,73.3,5,True
+U368198,Control,LATAM,Free,1768.0,6,0,214.0,3,True
+U794498,Treatment,North America,Premium,559.0,12,0,175.2,9,True
+U207211,Control,North America,Premium,423.0,9,0,48.9,5,True
+U814200,Control,LATAM,Free,1488.0,7,0,145.8,4,True
+U494386,Control,North America,Free,518.0,12,0,48.8,11,True
+U666595,Control,North America,Free,437.0,8,0,65.8,6,True
+U930992,Control,North America,Free,1251.0,13,1,147.5,12,False
+U695532,Treatment,North America,Free,256.0,10,0,510.8,9,True
+U261342,Control,Europe,Free,1048.0,5,0,32.4,3,True
+U533420,Control,LATAM,Premium,767.0,13,0,123.1,10,True
+U452567,Treatment,North America,Premium,1181.0,8,0,102.8,6,True
+U625082,Control,LATAM,Premium,970.0,9,0,76.7,8,True
+U132202,Control,North America,Premium,3033.0,6,1,42.9,3,False
+U456579,Treatment,Europe,Free,820.0,11,0,151.9,9,True
+U351996,Treatment,North America,Free,517.0,11,0,197.29999999999998,8,True
+U150241,Treatment,APAC,Free,707.0,8,0,90.5,7,True
+U962257,Control,MEA,Premium,962.0,12,0,152.8,8,True
+U940679,Treatment,Europe,Free,2064.0,14,0,103.2,10,True
+U122469,Control,North America,Free,1096.0,6,0,36.6,3,True
+U440661,Treatment,North America,Free,372.0,7,0,180.8,5,True
+U953566,Treatment,North America,Free,4000.0,9,0,121.0,4,True
+U785106,Treatment,APAC,Premium,1395.0,11,0,180.7,9,True
+U248570,Control,North America,Premium,354.0,14,0,260.4,10,True
+U508969,Control,MEA,Free,277.0,8,0,207.0,7,True
+U637225,Treatment,Europe,Premium,232.0,12,0,198.5,9,True
+U369172,Treatment,Europe,Free,680.0,4,0,143.3,2,True
+U363830,Treatment,APAC,Free,701.0,8,0,565.5,5,True
+U231193,Treatment,North America,Free,415.0,13,0,54.300000000000004,11,True
+U116320,Treatment,APAC,Premium,201.0,13,0,68.7,7,True
+U175767,Control,North America,Premium,283.0,4,0,43.5,2,True
+U312177,Control,APAC,Free,1111.0,12,0,161.9,8,True
+U102766,Control,Europe,Premium,566.0,5,0,92.5,4,True
+U817278,Control,North America,Free,312.0,7,0,50.400000000000006,3,True
+U262862,Control,APAC,Free,766.0,12,0,182.2,9,True
+U127017,Treatment,North America,Premium,874.0,11,0,85.3,7,True
+U658765,Treatment,North America,Premium,943.0,13,0,102.2,8,True
+U777242,Treatment,APAC,Premium,745.0,13,0,290.5,12,True
+U360553,Control,Europe,Premium,663.0,11,0,81.0,3,True
+U197426,Treatment,APAC,Free,1570.0,9,0,70.8,6,True
+U770152,Treatment,LATAM,Premium,294.0,11,0,187.7,8,True
+U128109,Treatment,LATAM,Premium,599.0,11,0,85.6,8,True
+U541016,Treatment,North America,Free,115.0,8,0,56.0,5,True
+U243803,Treatment,North America,Free,540.0,6,0,176.8,6,True
+U842416,Treatment,MEA,Premium,805.0,10,0,78.6,9,True
+U146640,Control,North America,Free,1243.0,9,0,32.7,6,True
+U956187,Treatment,Europe,Free,119.0,11,0,200.6,9,True
+U389728,Control,North America,Premium,788.0,11,0,95.89999999999999,7,True
+U176189,Control,North America,Premium,2264.0,8,0,53.0,5,True
+U543234,Control,Europe,Premium,993.0,4,0,155.4,4,True
+U877422,Treatment,APAC,Premium,247.0,12,0,781.6,9,True
+U474209,Treatment,APAC,Free,541.0,12,1,171.0,10,False
+U743328,Treatment,APAC,Premium,1015.0,14,0,457.1,11,True
+U874475,Control,North America,Free,431.0,9,0,24.5,6,True
+U624077,Control,Europe,Premium,855.0,11,0,435.1,9,True
+U206707,Treatment,North America,Free,819.0,12,0,103.7,7,True
+U240356,Control,LATAM,Premium,673.0,10,0,272.70000000000005,10,True
+U980119,Treatment,Europe,Premium,223.0,10,0,64.3,6,True
+U628129,Control,Europe,Premium,394.0,9,1,62.5,6,False
+U222912,Treatment,North America,Free,2413.0,13,0,54.5,9,True
+U358665,Treatment,APAC,Free,513.0,10,0,120.5,7,True
+U480481,Treatment,APAC,Free,563.0,9,1,351.8,7,False
+U392164,Control,APAC,Free,561.0,10,0,137.3,7,True
+U565605,Treatment,North America,Premium,1222.0,12,0,543.2,8,True
+U995147,Treatment,MEA,Free,585.0,13,0,100.9,11,True
+U811605,Treatment,North America,Premium,684.0,6,0,104.1,3,True
+U454675,Treatment,Europe,Free,788.0,9,0,93.8,7,True
+U369247,Control,North America,Free,1315.0,14,0,235.2,12,True
+U627251,Control,North America,Premium,686.0,5,0,49.9,5,True
+U403981,Control,Europe,Free,742.0,9,0,159.9,4,True
+U293718,Control,North America,Free,448.0,13,0,87.3,7,True
+U524857,Treatment,Europe,Free,,8,0,47.4,8,True
+U227165,Control,LATAM,Free,1050.0,3,0,7.5,2,True
+U873990,Control,APAC,Premium,1100.0,10,0,120.2,9,True
+U210194,Control,LATAM,Free,2176.0,14,0,298.9,10,True
+U800528,Control,Europe,Free,371.0,10,0,303.3,7,True
+U387004,Control,North America,Premium,707.0,10,0,83.6,5,True
+U339887,Treatment,APAC,Free,588.0,12,0,78.8,9,True
+U753309,Control,North America,Premium,1927.0,9,0,172.5,6,True
+U374916,Treatment,North America,Free,1129.0,6,0,47.6,4,True
+U767807,Control,North America,Premium,165.0,7,0,154.8,6,True
+U253768,Control,LATAM,Free,418.0,10,0,136.5,8,True
+U857184,Treatment,Europe,Free,535.0,12,0,149.5,9,True
+U825273,Control,LATAM,Premium,190.0,7,0,69.3,4,True
+U310680,Control,Europe,Premium,747.0,4,0,85.3,4,True
+U200269,Treatment,Europe,Premium,464.0,9,0,112.0,7,True
+U113185,Treatment,Europe,Premium,2238.0,6,0,42.3,5,True
+U830275,Treatment,North America,Free,864.0,10,0,152.3,7,True
+U988717,Control,Europe,Premium,519.0,8,0,339.2,6,True
+U256748,Treatment,LATAM,Premium,311.0,9,0,124.39999999999999,6,True
+U445464,Treatment,Europe,Free,663.0,7,0,59.699999999999996,5,True
+U380832,Treatment,North America,Free,1821.0,13,0,169.4,10,True
+U823479,Control,LATAM,Free,593.0,11,0,205.5,8,True
+U323842,Control,Europe,Premium,668.0,5,1,49.4,4,False
+U864215,Control,North America,Free,1437.0,12,0,72.1,10,True
+U766686,Control,North America,Free,847.0,8,0,196.2,6,True
+U700876,Treatment,Europe,Premium,1205.0,12,0,122.0,11,True
+U577228,Control,Europe,Premium,907.0,13,1,193.0,9,False
+U266474,Control,LATAM,Free,872.0,11,0,83.9,9,True
+U962808,Control,North America,Premium,156.0,11,0,153.6,9,True
+U825343,Control,APAC,Free,274.0,10,1,145.1,5,False
+U908018,Control,North America,Premium,784.0,10,0,58.8,7,True
+U262152,Control,LATAM,Free,336.0,10,0,207.79999999999998,9,True
+U395107,Control,APAC,Free,664.0,13,0,208.0,11,True
+U751457,Treatment,Europe,Premium,252.0,14,0,190.70000000000002,8,True
+U910737,Control,North America,Free,1445.0,10,0,257.2,6,True
+U467170,Treatment,Europe,Free,371.0,10,0,137.6,5,True
+U802406,Control,MEA,Free,310.0,14,0,140.9,6,True
+U682968,Control,MEA,Premium,203.0,10,0,149.0,5,True
+U466509,Control,North America,Premium,1091.0,10,0,233.2,6,True
+U376223,Control,APAC,Premium,663.0,13,0,286.5,11,True
+U460538,Control,Europe,Premium,1410.0,11,0,134.9,9,True
+U328754,Control,North America,Premium,451.0,11,0,65.8,5,True
+U676692,Treatment,LATAM,Free,267.0,12,0,76.2,7,True
+U979980,Control,Europe,Free,,12,0,356.7,11,True
+U703376,Control,Europe,Premium,1598.0,8,1,64.4,4,False
+U800377,Treatment,APAC,Premium,152.0,13,0,27.0,12,True
+U697666,Control,Europe,Premium,833.0,13,0,302.2,9,True
+U440619,Control,LATAM,Premium,893.0,9,0,130.1,6,True
+U915480,Control,Europe,Free,1772.0,7,0,85.4,4,True
+U956586,Control,North America,Premium,348.0,8,1,78.69999999999999,5,False
+U587081,Control,Europe,Premium,142.0,11,0,230.0,6,True
+U671953,Treatment,MEA,Premium,487.0,12,0,80.1,8,True
+U321160,Treatment,Europe,Premium,1194.0,5,0,211.20000000000002,5,True
+U585430,Treatment,North America,Premium,695.0,13,0,82.3,8,True
+U917187,Control,LATAM,Premium,960.0,10,0,74.5,4,True
+U904128,Control,MEA,Free,283.0,8,1,41.8,4,False
+U726818,Control,APAC,Premium,566.0,9,1,134.0,7,False
+U192779,Control,Europe,Free,714.0,8,0,127.1,6,True
+U444461,Control,Europe,Free,176.0,10,0,227.1,6,True
+U511748,Control,Europe,Free,711.0,6,0,91.8,5,True
+U487220,Control,APAC,Free,527.0,12,0,253.1,8,True
+U867113,Control,APAC,Free,3425.0,12,0,59.4,8,True
+U412848,Control,APAC,Premium,675.0,5,0,21.3,4,True
