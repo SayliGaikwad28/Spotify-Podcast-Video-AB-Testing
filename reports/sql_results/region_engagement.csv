@@ -1,0 +1,11 @@
+Region,Variant,Total_Users,Avg_Podcast_Minutes
+APAC,Control,155,149.86
+APAC,Treatment,189,157.91
+Europe,Control,307,145.35
+Europe,Treatment,291,164.01
+LATAM,Control,173,135.22
+LATAM,Treatment,130,168.71
+MEA,Control,55,148.33
+MEA,Treatment,67,136.12
+North America,Control,325,146.6
+North America,Treatment,308,158.8

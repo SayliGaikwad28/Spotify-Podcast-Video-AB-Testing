@@ -40,7 +40,25 @@ The increase in crash incidence represents a significant stability concern.
 - Missing podcast listening observations were retained and assessed through sensitivity analysis.
 - The analysis does not establish the cause of the increased app crashes.
 
-## 5. Business Recommendation
+## 5. SQL Analysis
+
+The cleaned datasets were loaded into a SQLite database containing three tables:
+
+- `users` – Experiment group assignments and user demographics.
+- `activity` – Daily listening activity, discovery clicks and app crashes.
+- `user_level` – Aggregated user-level engagement metrics.
+
+Six SQL analyses were performed to independently examine the experiment results:
+
+1. Experiment group KPI comparison.
+2. Podcast conversion analysis.
+3. Discovery feed click analysis.
+4. App crash incidence analysis.
+5. Region-level engagement comparison.
+6. Daily engagement trend analysis.
+
+The SQL queries were executed successfully, and their results were exported as CSV files into `reports/sql_results/`. These analyses provide an additional validation layer for the findings presented in this report.
+:::
 
 ### ITERATE
 
